@@ -1052,15 +1052,16 @@
       }
 
       function shareProfile() {
+        const liveUrl = window.location.href.startsWith('http') ? window.location.href : 'https://phdinbz-bot.github.io/el-wifi-comedy/';
         const shareData = {
           title: 'Michael Lopez "El Wi-Fi" — Stand-Up Comedian & Actor',
-          text: 'Check out Michael Lopez ("El Wi-Fi") — upcoming stand-up shows, clips, merch & bookings (@michaelwifilopez):',
-          url: 'https://www.instagram.com/michaelwifilopez/'
+          text: 'Check out Michael Lopez ("El Wi-Fi") — upcoming stand-up shows, clips, merch & bookings:',
+          url: liveUrl
         };
         if (navigator.share) {
           navigator.share(shareData).catch(() => {});
         } else {
-          copyText('Michael Lopez ("El Wi-Fi") — https://www.instagram.com/michaelwifilopez/', t('toast_shared'));
+          copyText('Michael Lopez ("El Wi-Fi") — ' + liveUrl, t('toast_shared'));
         }
       }
 
