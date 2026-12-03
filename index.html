@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Michael Lopez "El Wi-Fi" — Stand-Up Comedian & Actor | Long Beach, CA</title>
+  <title>Michael Lopez “El Wi-Fi” — Stand-Up Comedian, Actor &amp; Long Beach Goods</title>
+  <meta name="description" content="Michael Lopez, aka El Wi-Fi, is a bilingual stand-up comedian and actor from Long Beach, CA. Live show tickets, film &amp; stand-up clips, official Bread &amp; Cash + El Wi-Fi merch, and direct booking." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
@@ -14,19 +15,21 @@
         extend: {
           fontFamily: {
             sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
-            display: ['Syne', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
           },
           colors: {
-            stage: '#12110F',
-            stageCard: '#1B1916',
-            bone: '#F6F2E9',
-            sand: '#EAE3D5',
-            ink: '#151412',
-            muted: '#5A544B',
-            gold: '#E2A41E',
-            goldDark: '#C48A0E',
-            sage: '#6E8B7B',
-            sageDark: '#4B6456',
+            stage: '#140E0D',
+            stageCard: '#1F1514',
+            wine: '#351719',
+            bone: '#F6EFE4',
+            sand: '#EAE0CF',
+            cream: '#FFF9F0',
+            ink: '#1E1512',
+            muted: '#5E4D44',
+            gold: '#E5AF36',
+            goldDark: '#C69018',
+            sage: '#4E6758',
+            sageDark: '#33463B',
           }
         }
       }
@@ -34,21 +37,24 @@
   </script>
   <style>
     :root {
-      --stage: #12110F;
-      --stage-card: #1B1916;
-      --bone: #F6F2E9;
-      --sand: #EAE3D5;
-      --ink: #151412;
-      --muted: #5A544B;
-      --gold: #E2A41E;
-      --sage: #6E8B7B;
+      --stage: #140E0D;
+      --stage-card: #1F1514;
+      --wine: #351719;
+      --bone: #F6EFE4;
+      --sand: #EAE0CF;
+      --cream: #FFF9F0;
+      --ink: #1E1512;
+      --muted: #5E4D44;
+      --gold: #E5AF36;
+      --sage: #4E6758;
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 80px;
       background-color: var(--stage);
       color: var(--ink);
-      scrollbar-color: #E2A41E #12110F;
+      scrollbar-color: #E5AF36 #140E0D;
       scrollbar-width: thin;
     }
     body {
@@ -59,15 +65,15 @@
       overflow-x: hidden;
     }
     ::selection {
-      background-color: #E2A41E;
-      color: #12110F;
+      background-color: #E5AF36;
+      color: #140E0D;
     }
     :focus-visible {
-      outline: 2px solid #E2A41E;
+      outline: 2px solid #E5AF36;
       outline-offset: 3px;
     }
     .font-display {
-      font-family: 'Syne', 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-family: 'Fraunces', Georgia, serif;
       letter-spacing: -0.03em;
     }
     .tabular-nums {
@@ -75,19 +81,24 @@
     }
     .stage-spotlight {
       background:
-        radial-gradient(circle at 78% 28%, rgba(226, 164, 30, 0.16), transparent 46%),
-        radial-gradient(circle at 18% 80%, rgba(110, 139, 123, 0.14), transparent 48%),
-        #12110F;
+        radial-gradient(ellipse at 76% 32%, rgba(88, 32, 35, 0.72) 0%, transparent 56%),
+        radial-gradient(circle at 20% 82%, rgba(229, 175, 54, 0.10) 0%, transparent 45%),
+        #140E0D;
+    }
+    .cinema-room {
+      background:
+        radial-gradient(ellipse at 25% 20%, rgba(53, 23, 25, 0.85) 0%, transparent 60%),
+        #140E0D;
     }
     .card-lift {
       transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out), border-color 200ms var(--ease-out);
     }
     .card-lift:hover {
       transform: translateY(-3px);
-      box-shadow: 0 18px 36px -14px rgba(18, 17, 15, 0.22);
+      box-shadow: 0 20px 38px -16px rgba(20, 14, 13, 0.24);
     }
     .photo-zoom img {
-      transition: transform 360ms var(--ease-out);
+      transition: transform 380ms var(--ease-out);
     }
     .photo-zoom:hover img {
       transform: scale(1.03);
@@ -101,17 +112,16 @@
     .btn-press:active {
       transform: translateY(1px);
     }
-    /* Optional Mobile Frame Simulator on Desktop */
     body.preview-mobile-frame {
-      background-color: #0B0A09;
+      background-color: #0B0807;
     }
     body.preview-mobile-frame #siteShell {
       max-width: 412px;
       margin: 20px auto;
       border-radius: 32px;
       overflow: hidden;
-      border: 6px solid #2A2723;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+      border: 6px solid #2C211F;
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.72);
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -122,49 +132,45 @@
 <body class="antialiased">
   <div id="siteShell" class="bg-bone min-h-screen">
 
-    <!-- STICKY STAGE MARQUEE HEADER WITH SOCIALS + VIEWPORT PREVIEW + EN/ES -->
+    <!-- STICKY CLUB MARQUEE HEADER -->
     <header class="sticky top-0 z-40 bg-stage/95 backdrop-blur-md border-b border-white/10 text-bone">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-3">
-        <!-- Brand Lockup -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[74px] flex items-center justify-between gap-3">
+        <!-- Brand Lockup with Real Die-Cut Bread & Cash Mascot -->
         <a href="#top" class="flex items-center gap-3 shrink-0 group" aria-label="Michael Lopez El Wi-Fi Home">
-          <span class="w-10 h-10 rounded-xl bg-stageCard flex items-center justify-center border-2 border-gold shadow-sm group-hover:border-white transition-colors">
-            <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12.55a11 11 0 0 1 14.08 0" />
-              <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
-              <circle cx="12" cy="19.5" r="1.3" fill="currentColor" stroke="none" />
-            </svg>
+          <span class="w-11 h-11 rounded-xl bg-stageCard p-1 flex items-center justify-center border border-gold/50 group-hover:border-gold transition-colors">
+            <img src="assets/el-wifi-bread-cash-alpha.webp" alt="El Wi-Fi Bread & Cash Emblem" class="w-full h-full object-contain" />
           </span>
           <div class="leading-tight">
-            <span class="font-display font-extrabold text-lg tracking-tight block text-bone">EL WI-FI</span>
-            <span class="text-[11px] font-semibold text-gold uppercase tracking-wider block">Michael Lopez</span>
+            <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight block text-cream">El Wi-Fi</span>
+            <span class="text-[10px] font-bold text-gold uppercase tracking-widest block">Michael Lopez</span>
           </div>
         </a>
 
         <!-- Desktop Primary Navigation -->
-        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-bone/80" aria-label="Primary">
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-bone/85" aria-label="Primary">
           <a href="#shows" class="hover:text-gold transition-colors" data-i18n="nav_shows">Shows</a>
+          <a href="#clips" class="hover:text-gold transition-colors" data-i18n="nav_clips">On Screen</a>
+          <a href="#merch" class="hover:text-gold transition-colors" data-i18n="nav_merch">Long Beach Goods</a>
           <a href="#socials" class="hover:text-gold transition-colors" data-i18n="nav_socials">Socials</a>
-          <a href="#clips" class="hover:text-gold transition-colors" data-i18n="nav_clips">Watch</a>
-          <a href="#merch" class="hover:text-gold transition-colors" data-i18n="nav_merch">Merch</a>
           <a href="#about" class="hover:text-gold transition-colors" data-i18n="nav_about">Bio</a>
         </nav>
 
-        <!-- Right Controls: Social Icons + Viewport Preview Switcher + EN/ES + Book CTA + Mobile Hamburger -->
-        <div class="flex items-center gap-2 sm:gap-2.5">
-          <!-- Header Social Quick Icons -->
-          <div class="hidden sm:flex items-center gap-1.5 pr-1 border-r border-white/10">
-            <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-gold hover:text-stage flex items-center justify-center text-bone transition-colors" aria-label="Instagram @michaelwifilopez" title="Instagram @michaelwifilopez">
+        <!-- Header Right Controls -->
+        <div class="flex items-center gap-2">
+          <!-- Social Quick Icons -->
+          <div class="hidden sm:flex items-center gap-1.5 pr-1.5 border-r border-white/10">
+            <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-gold hover:text-stage flex items-center justify-center text-bone transition-colors" aria-label="Instagram @michaelwifilopez" title="@michaelwifilopez">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
             </a>
             <a href="https://www.youtube.com/watch?v=29JHePGAPLQ" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-gold hover:text-stage flex items-center justify-center text-bone transition-colors" aria-label="YouTube" title="YouTube">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><polygon points="10 15 15 12 10 9 10 15" fill="currentColor" stroke="none"/></svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
             </a>
             <button id="headerShareBtn" type="button" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-gold hover:text-stage flex items-center justify-center text-bone transition-colors" aria-label="Share Website" title="Share Website">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
             </button>
           </div>
 
-          <!-- Desktop vs Mobile View Switcher (Visible on wide screens so user can preview both!) -->
+          <!-- Desktop vs Mobile View Switcher -->
           <div class="hidden xl:inline-flex items-center bg-white/5 border border-white/15 rounded-full p-0.5 text-[11px] font-semibold" role="group" aria-label="Viewport layout preview">
             <button id="viewDesktopBtn" type="button" class="px-2.5 py-1 rounded-full bg-gold text-stage font-bold transition-colors" aria-pressed="true">Desktop</button>
             <button id="viewMobileBtn" type="button" class="px-2.5 py-1 rounded-full text-bone/75 hover:text-bone transition-colors" aria-pressed="false">Mobile</button>
@@ -176,10 +182,16 @@
             <button id="langEsBtn" type="button" class="px-2.5 py-1 rounded-full transition-colors text-bone/75 hover:text-bone" aria-pressed="false">ES</button>
           </div>
 
-          <!-- Desktop Book Button -->
+          <!-- Interactive Merch Bag Trigger -->
+          <button id="headerCartBtn" type="button" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-cream text-xs font-bold btn-press tabular-nums" aria-label="Open Merch Bag">
+            <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span id="cartBadge">0</span>
+          </button>
+
+          <!-- Desktop Book CTA -->
           <a href="#book" class="hidden md:inline-flex items-center px-4 py-2 rounded-xl bg-gold hover:bg-goldDark text-stage font-bold text-xs sm:text-sm btn-press" data-i18n="nav_book">Book Michael</a>
 
-          <!-- Mobile Hamburger -->
+          <!-- Mobile Menu Button -->
           <button id="mobileMenuBtn" type="button" class="lg:hidden w-10 h-10 rounded-xl border border-white/15 bg-white/5 flex items-center justify-center text-bone btn-press" aria-label="Toggle Menu" aria-expanded="false">
             <svg id="menuIconOpen" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
             <svg id="menuIconClose" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6l-12 12"/></svg>
@@ -187,15 +199,15 @@
         </div>
       </div>
 
-      <!-- Mobile Menu Drawer (Includes Socials Upfront) -->
+      <!-- Mobile Menu -->
       <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 bg-stage px-4 py-5 space-y-2">
         <a href="#shows" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_shows">Shows</a>
+        <a href="#clips" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_clips">On Screen</a>
+        <a href="#merch" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_merch">Long Beach Goods</a>
         <a href="#socials" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_socials">Socials</a>
-        <a href="#clips" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_clips">Watch</a>
-        <a href="#merch" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_merch">Merch</a>
         <a href="#about" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-bone hover:bg-white/10" data-i18n="nav_about">Bio</a>
         <div class="pt-3 border-t border-white/10 flex items-center gap-2">
-          <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-white/10 text-bone text-xs font-bold text-center">Instagram @michaelwifilopez</a>
+          <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-white/10 text-bone text-xs font-bold text-center">@michaelwifilopez</a>
           <a href="https://www.youtube.com/watch?v=29JHePGAPLQ" target="_blank" rel="noopener noreferrer" class="py-2.5 px-4 rounded-xl bg-white/10 text-bone text-xs font-bold">YouTube</a>
         </div>
         <a href="#book" class="mobile-nav-link block py-3 px-4 rounded-xl bg-gold text-stage font-bold text-center mt-2" data-i18n="nav_book">Book Michael</a>
@@ -203,64 +215,71 @@
     </header>
 
     <main id="top">
-      <!-- HERO: Late-Night Comedy Stage World (Persuade + Experience) -->
-      <section class="stage-spotlight text-bone py-10 sm:py-16 lg:py-20 border-b border-white/10">
+      <!-- HERO: Velvet Club Spotlight + Framed Stage Portrait -->
+      <section class="stage-spotlight text-cream py-10 sm:py-16 lg:py-20 border-b border-white/10 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <!-- Left Stage Headline + Actions + Direct Social Pills -->
+          <!-- Copy Column -->
           <div class="lg:col-span-7 order-2 lg:order-1">
-            <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-[4.25rem] leading-[1.02] text-bone mb-5">
-              <span data-i18n="hero_title_1">Michael Lopez</span>
-              <span class="block text-gold mt-1" data-i18n="hero_title_2">"El Wi-Fi"</span>
+            <h1 class="font-display font-extrabold text-5xl sm:text-7xl lg:text-[5.4rem] leading-[0.94] text-cream mb-6">
+              <span class="block text-xl sm:text-2xl font-sans font-bold tracking-normal text-gold mb-3" data-i18n="hero_title_1">Michael Lopez · Long Beach, CA</span>
+              <span class="block tracking-tight" data-i18n="hero_title_2">EL WI-FI</span>
             </h1>
 
-            <p class="text-base sm:text-lg text-bone/80 max-w-2xl leading-relaxed mb-8" data-i18n="hero_sub">
-              Long Beach stand-up comedian and actor delivering sharp crowd work and neighborhood stories in English and Spanish—onstage across SoCal and onscreen in Horchata with Oatmilk.
+            <p class="text-base sm:text-xl text-bone/85 max-w-xl leading-relaxed mb-8" data-i18n="hero_sub">
+              Neighborhood stories, sharp crowd work, and bilingual stand-up in English and Spanish—live across Southern California and onscreen in Horchata with Oatmilk.
             </p>
 
             <!-- Primary Fan vs. Booker Fork -->
-            <div class="flex flex-col sm:flex-row gap-3.5 mb-8">
-              <a href="#shows" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gold hover:bg-goldDark text-stage font-bold text-sm sm:text-base btn-press shadow-lg">
-                <span data-i18n="cta_shows">See Live Show Dates</span>
+            <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 mb-8">
+              <a href="#shows" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gold hover:bg-goldDark text-stage font-extrabold text-sm sm:text-base btn-press shadow-lg">
+                <span data-i18n="cta_shows">Tickets &amp; Live Dates</span>
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-              <a href="#book" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-bone font-bold text-sm sm:text-base btn-press">
-                <span data-i18n="cta_book">Book Michael / Casting</span>
+              <a href="#merch" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-cream font-bold text-sm sm:text-base btn-press">
+                <span data-i18n="cta_merch">Shop Long Beach Goods</span>
+              </a>
+              <a href="#book" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl border border-gold/40 hover:border-gold text-gold font-bold text-sm sm:text-base btn-press">
+                <span data-i18n="cta_book">Book / Casting</span>
               </a>
             </div>
 
-            <!-- Prominent Hero Socials Dock -->
-            <div class="flex flex-wrap items-center gap-2.5 pt-6 border-t border-white/10">
-              <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-stage text-bone text-xs font-bold transition-colors btn-press">
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            <!-- Signature Mascot Crest + Direct Socials Strip -->
+            <div class="flex flex-wrap items-center gap-3 pt-6 border-t border-white/10">
+              <div class="inline-flex items-center gap-2.5 pr-3 border-r border-white/15">
+                <img src="assets/el-wifi-bread-cash-alpha.webp" alt="TMB ENT Bread and Cash Crest" class="w-11 h-11 object-contain" />
+                <span class="text-xs font-bold uppercase tracking-wider text-bone/70">TMB ENT</span>
+              </div>
+              <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-stage text-cream text-xs font-bold transition-colors btn-press">
+                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>
                 <span>@michaelwifilopez · 32.4K</span>
               </a>
-              <a href="https://www.youtube.com/watch?v=29JHePGAPLQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-stage text-bone text-xs font-bold transition-colors btn-press">
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><polygon points="10 15 15 12 10 9 10 15" fill="currentColor" stroke="none"/></svg>
-                <span data-i18n="hero_yt_pill">YouTube · "El WiFi"</span>
+              <a href="https://www.youtube.com/watch?v=29JHePGAPLQ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-stage text-cream text-xs font-bold transition-colors btn-press">
+                <span data-i18n="hero_yt_pill">YouTube · “El WiFi”</span>
               </a>
-              <a href="https://www.youtube.com/watch?v=97pXT6TUXpo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-stage text-bone text-xs font-bold transition-colors btn-press">
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg>
+              <a href="https://www.instagram.com/horchatawithoatmilk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-stage text-cream text-xs font-bold transition-colors btn-press">
                 <span>@horchatawithoatmilk</span>
               </a>
             </div>
           </div>
 
-          <!-- Right Portrait Poster + Floating Live Next-Show Ticket Stub -->
+          <!-- Framed Gallery Portrait + Next Show Ticket Stub -->
           <div class="lg:col-span-5 order-1 lg:order-2">
             <div class="relative max-w-md mx-auto lg:max-w-none">
-              <div class="rounded-2xl overflow-hidden bg-stageCard border border-white/15 shadow-2xl photo-zoom aspect-[3/4]">
-                <img
-                  src="assets/michael-el-wifi-portrait.webp"
-                  alt="Michael Lopez El Wi-Fi studio portrait wearing sage and yellow El Wi-Fi trucker hat and browline sunglasses"
-                  class="w-full h-full object-cover object-top"
-                />
+              <div class="p-2.5 rounded-2xl bg-stageCard border border-gold/40 shadow-2xl">
+                <div class="rounded-xl overflow-hidden bg-wine photo-zoom aspect-[3/4]">
+                  <img
+                    src="assets/michael-el-wifi-portrait.webp"
+                    alt="Michael Lopez El Wi-Fi studio portrait wearing his sage and gold El Wi-Fi trucker hat and sunglasses"
+                    class="w-full h-full object-cover object-top"
+                  />
+                </div>
               </div>
-              <!-- Floating Marquee Badge -->
-              <a href="#shows" class="mt-3 sm:mt-0 sm:absolute sm:-bottom-4 sm:-left-4 bg-bone text-ink rounded-xl px-4 py-3 border-2 border-gold shadow-xl flex items-center justify-between sm:justify-start gap-3 btn-press">
+              <!-- Floating Live Next-Show Ticket Stub -->
+              <a href="#shows" class="mt-3 sm:mt-0 sm:absolute sm:-bottom-4 sm:-left-4 bg-cream text-ink rounded-xl px-4 py-3 border-2 border-gold shadow-xl flex items-center justify-between sm:justify-start gap-3 btn-press">
                 <span class="w-2.5 h-2.5 rounded-full bg-sage shrink-0"></span>
                 <div class="text-xs leading-tight">
-                  <span class="font-bold block text-ink" id="heroNextShowLabel">Long Beach, CA · Live Stand-Up</span>
-                  <span class="text-muted font-medium" data-i18n="hero_stub_sub">Long Beach · SoCal · Bilingual EN/ES</span>
+                  <span class="font-extrabold block text-ink tabular-nums" id="heroNextShowLabel">DEC 18 · Los Angeles, CA</span>
+                  <span class="text-muted font-medium" data-i18n="hero_stub_sub">The $5 Dollar Showdown · Eventbrite</span>
                 </div>
               </a>
             </div>
@@ -268,53 +287,158 @@
         </div>
       </section>
 
-      <!-- SHOWS: Auto-Expiring Marquee Ticket Rows -->
+      <!-- MARQUEE RIBBON -->
+      <div class="bg-wine text-gold border-b border-white/10 py-3.5">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap items-center justify-around gap-4 text-xs sm:text-sm font-extrabold uppercase tracking-widest">
+          <span data-i18n="mq_1">Live Stand-Up</span>
+          <span class="text-bone/40" aria-hidden="true">✦</span>
+          <span data-i18n="mq_2">Film &amp; Music Videos</span>
+          <span class="text-bone/40" aria-hidden="true">✦</span>
+          <span data-i18n="mq_3">Long Beach Goods</span>
+          <span class="text-bone/40 hidden sm:inline" aria-hidden="true">✦</span>
+          <span class="hidden sm:inline" data-i18n="mq_4">English &amp; Español</span>
+        </div>
+      </div>
+
+      <!-- SHOWS: Verified Eventbrite Show + Auto-Expiring Schedule -->
       <section id="shows" class="py-16 sm:py-24 bg-bone border-b border-ink/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-ink" data-i18n="shows_heading">Upcoming Shows</h2>
-              <p class="text-sm sm:text-base text-muted mt-2" data-i18n="shows_tz_note">Pacific Time · Past dates drop off automatically</p>
+              <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-ink" data-i18n="shows_heading">See You at the Show.</h2>
+              <p class="text-sm sm:text-base text-muted mt-2" data-i18n="shows_tz_note">Pacific Time · Past dates hide automatically</p>
             </div>
-            <button id="openAgentFromShows" type="button" class="self-start sm:self-auto px-4 py-2 rounded-xl bg-sand hover:bg-ink hover:text-bone text-ink text-xs font-bold border border-ink/15 transition-colors btn-press" data-i18n="shows_agent_link">Agent Sheet Mode</button>
+            <button id="openAgentFromShows" type="button" class="self-start sm:self-auto px-4 py-2 rounded-xl bg-sand hover:bg-ink hover:text-cream text-ink text-xs font-bold border border-ink/15 transition-colors btn-press" data-i18n="shows_agent_link">Agent Sheet Mode</button>
           </div>
 
-          <div id="showsContainer" class="space-y-3 tabular-nums"></div>
+          <div id="showsContainer" class="space-y-3.5 tabular-nums"></div>
 
-          <!-- Private Routing Strip -->
-          <div class="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-sand/80 rounded-2xl p-5 sm:p-6 border border-ink/10">
-            <p class="text-sm sm:text-base font-medium text-ink" data-i18n="shows_private_note">
-              Looking to book a club weekend, private party, corporate event, or bilingual host spot? Open dates are handled directly through management.
-            </p>
-            <a href="#book" class="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-ink text-bone text-sm font-bold btn-press hover:bg-ink/90" data-i18n="shows_inquire_cta">Request Dates</a>
+          <!-- Instagram Flyers + Private Routing Strip -->
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-cream rounded-2xl p-5 sm:p-6 border border-ink/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg text-ink" data-i18n="shows_ig_title">Pop-Up Sets &amp; Show Flyers</h3>
+                <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="shows_ig_sub">Follow @michaelwifilopez for last-minute SoCal lineups and guest spots.</p>
+              </div>
+              <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-ink/20 hover:border-ink text-ink text-xs font-bold btn-press" data-i18n="shows_ig_cta">Follow on IG</a>
+            </div>
+            <div class="bg-sand/85 rounded-2xl p-5 sm:p-6 border border-ink/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg text-ink" data-i18n="shows_book_title">Book a Club or Private Date</h3>
+                <p class="text-xs sm:text-sm text-muted mt-1" data-i18n="shows_private_note">Weekend holds, private events, and bilingual hosting go straight to Carlos.</p>
+              </div>
+              <a href="#book" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-ink text-cream text-xs font-bold btn-press hover:bg-ink/90" data-i18n="shows_inquire_cta">Request Dates</a>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- SOCIALS HUB: Unmissable Multi-Platform Social Command Center -->
-      <section id="socials" class="py-16 sm:py-24 bg-white border-b border-ink/10">
+      <!-- ON SCREEN & CLIPS: Real Horchata Premiere Photo + Stand-Up Interview + Music Videos -->
+      <section id="clips" class="py-16 sm:py-24 cinema-room text-cream border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-ink" data-i18n="socials_heading">Follow El Wi-Fi Online</h2>
-              <p class="text-sm sm:text-base text-muted mt-2" data-i18n="socials_sub">Daily reels, crowd-work clips, podcast sit-downs, and movie updates.</p>
+              <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-cream" data-i18n="clips_heading">Michael on Screen.</h2>
+              <p class="text-sm sm:text-base text-bone/75 mt-2" data-i18n="clips_sub">Independent film, Spanish-language sit-downs, and music video appearances.</p>
             </div>
-            <button id="sectionShareBtn" type="button" class="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-ink text-bone text-xs sm:text-sm font-bold btn-press">
-              <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
-              <span data-i18n="socials_share_btn">Share Profile Link</span>
+            <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-gold hover:text-cream inline-flex items-center gap-1.5 transition-colors">
+              <span data-i18n="clips_ig_link">Watch daily reels on @michaelwifilopez</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+
+          <div id="clipsContainer" class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6"></div>
+
+          <!-- Music Video & On-Camera Collaborations Strip -->
+          <article class="rounded-2xl bg-stageCard border border-white/10 p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-5">
+            <div>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-cream mb-1.5" data-i18n="mv_title">Music Video Appearances &amp; Character Cameos</h3>
+              <p class="text-sm text-bone/75 max-w-2xl leading-relaxed" data-i18n="mv_desc">
+                Michael’s on-camera work spans music video appearances, viral character sketches ("El Vitor"), and independent cinema. Contact management for casting sheets and artist collaborations.
+              </p>
+            </div>
+            <a href="#book" class="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-white/10 hover:bg-gold hover:text-stage border border-white/15 text-cream text-xs sm:text-sm font-bold btn-press" data-i18n="mv_cta">Casting &amp; Collaborations</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- UPGRADED MERCH STOREFRONT: LONG BEACH GOODS (Bread & Cash Capsule + El Wi-Fi Classics + Bag) -->
+      <section id="merch" class="py-16 sm:py-24 bg-[#EADBC4] border-b border-ink/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Editorial Merch Header -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+              <h2 class="font-display font-extrabold text-4xl sm:text-6xl text-ink leading-none" data-i18n="merch_heading">Long Beach Goods.</h2>
+              <p class="text-sm sm:text-base text-muted mt-3 max-w-xl" data-i18n="merch_sub">
+                Two signature capsules—the TMB ENT Bread &amp; Cash streetwear drop and the custom EL WI-FI embroidered stage collection. Printed and shipped on demand.
+              </p>
+            </div>
+            <button id="merchOpenBagBtn" type="button" class="self-start lg:self-auto inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-ink text-cream text-xs sm:text-sm font-bold btn-press shadow-sm tabular-nums">
+              <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span data-i18n="merch_bag_btn">View Merch Bag</span>
+              <span id="merchSectionBagCount" class="px-2 py-0.5 rounded-full bg-gold text-stage text-xs font-extrabold">0</span>
             </button>
           </div>
 
-          <!-- Asymmetric Bento Social Grid (Spotlight IG + 3 Direct Channels) -->
+          <!-- Editorial Capsule Spotlight Banner (Sage & Gold Feature Card) -->
+          <div class="rounded-2xl bg-sageDark text-cream overflow-hidden border border-ink/15 shadow-lg grid grid-cols-1 lg:grid-cols-12 mb-10">
+            <div class="lg:col-span-7 aspect-[16/10] lg:aspect-auto bg-stage relative overflow-hidden photo-zoom">
+              <img src="assets/merch-trucker-hat.webp" alt="Signature EL WI-FI Sage and Gold Mesh Trucker Hat" class="w-full h-full object-cover" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-stage/90 text-gold text-xs font-bold uppercase tracking-wider" data-i18n="capsule_pill">Signature Stage Piece</span>
+            </div>
+            <div class="lg:col-span-5 p-6 sm:p-9 flex flex-col justify-center gap-5">
+              <div class="flex items-center gap-3">
+                <img src="assets/el-wifi-bread-cash-alpha.webp" alt="Bread & Cash Mascot" class="w-12 h-12 object-contain" />
+                <span class="text-xs font-bold uppercase tracking-widest text-gold" data-i18n="capsule_kicker">EL WI-FI × TMB ENT</span>
+              </div>
+              <h3 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-cream" data-i18n="capsule_title">The Stage Trucker &amp; Bread &amp; Cash Drop</h3>
+              <p class="text-sm sm:text-base text-bone/85 leading-relaxed" data-i18n="capsule_desc">
+                Built around Michael’s sage-and-gold stage trucker hat—rebuilt with a custom embroidered EL WI-FI signal patch—and his TMB ENT Bread &amp; Cash mascot on heavyweight washed fleece and tees.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <button type="button" id="quickAddHeroHatBtn" class="px-5 py-3 rounded-xl bg-gold hover:bg-goldDark text-stage font-extrabold text-xs sm:text-sm btn-press" data-i18n="capsule_cta">Add Trucker Hat — $32</button>
+                <span class="text-xs text-bone/70 font-medium" data-i18n="capsule_ship_note">Free U.S. shipping on $75+</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Capsule / Category Filter Pills -->
+          <div id="merchFilterBar" class="flex flex-wrap items-center gap-2 mb-7" role="group" aria-label="Merch categories">
+            <button type="button" data-merch-cat="all" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-ink text-cream border border-ink btn-press" data-i18n="merch_cat_all">All Goods (8)</button>
+            <button type="button" data-merch-cat="bread_cash" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-cream text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_bread">Bread &amp; Cash Capsule</button>
+            <button type="button" data-merch-cat="apparel" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-cream text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_apparel">Apparel</button>
+            <button type="button" data-merch-cat="headwear" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-cream text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_headwear">Headwear</button>
+            <button type="button" data-merch-cat="accessories" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-cream text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_accessories">Mugs &amp; Stickers</button>
+          </div>
+
+          <!-- 8-Item Photorealistic Merch Grid -->
+          <div id="merchContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 tabular-nums"></div>
+        </div>
+      </section>
+
+      <!-- SOCIALS HUB -->
+      <section id="socials" class="py-16 sm:py-24 bg-cream border-b border-ink/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-ink" data-i18n="socials_heading">Follow El Wi-Fi</h2>
+              <p class="text-sm sm:text-base text-muted mt-2" data-i18n="socials_sub">Daily reels, interviews, show flyers, and Horchata with Oatmilk updates.</p>
+            </div>
+            <button id="sectionShareBtn" type="button" class="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-ink text-cream text-xs sm:text-sm font-bold btn-press">
+              <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+              <span data-i18n="socials_share_btn">Share Website Link</span>
+            </button>
+          </div>
+
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-            <!-- Featured Instagram Spotlight Card -->
-            <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="lg:col-span-7 rounded-2xl bg-stage text-bone p-6 sm:p-8 border border-ink/15 card-lift flex flex-col justify-between gap-6">
+            <!-- Instagram Spotlight -->
+            <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="lg:col-span-7 rounded-2xl bg-stage text-cream p-6 sm:p-8 border border-ink/15 card-lift flex flex-col justify-between gap-6">
               <div class="flex items-start justify-between gap-4">
                 <div class="flex items-center gap-4">
                   <img src="assets/michael-el-wifi-portrait.webp" alt="Michael Lopez @michaelwifilopez avatar" class="w-16 h-16 rounded-full object-cover object-top border-2 border-gold shrink-0" />
                   <div>
                     <div class="flex items-center gap-1.5">
-                      <span class="font-display font-extrabold text-xl sm:text-2xl text-bone">@michaelwifilopez</span>
+                      <span class="font-display font-bold text-xl sm:text-2xl text-cream">@michaelwifilopez</span>
                       <svg class="w-5 h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-label="Verified"><path d="M12 2l2.4 2.1 3.1-.4 1.2 2.9 2.9 1.2-.4 3.1L23.3 13l-2.1 2.4.4 3.1-2.9 1.2-1.2 2.9-3.1-.4L12 24.3l-2.4-2.1-3.1.4-1.2-2.9-2.9-1.2.4-3.1L.7 13l2.1-2.4-.4-3.1 2.9-1.2 1.2-2.9 3.1.4L12 2zm-1.2 14.6l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4 3.6 3.6z"/></svg>
                     </div>
                     <p class="text-sm text-bone/75 mt-0.5" data-i18n="ig_card_role">Michael Lopez · Actor / Comedian · Long Beach, CA</p>
@@ -324,44 +448,44 @@
               </div>
 
               <p class="text-sm sm:text-base text-bone/85 leading-relaxed" data-i18n="ig_card_bio">
-                Main home for daily reels, skits ("El Vitor", "1 million" highlights), pop-up SoCal show flyers, and backstage clips with over 32.4K followers.
+                Daily reels, original characters ("El Vitor", "1 million"), SoCal show announcements, and behind-the-scenes clips with 32.4K+ followers.
               </p>
 
               <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-white/10">
                 <div class="flex items-center gap-5 text-xs sm:text-sm tabular-nums">
-                  <span><strong class="text-bone font-bold">991+</strong> <span class="text-bone/65" data-i18n="ig_posts">Posts</span></span>
-                  <span><strong class="text-bone font-bold">32.4K</strong> <span class="text-bone/65" data-i18n="ig_followers">Followers</span></span>
+                  <span><strong class="text-cream font-bold">991+</strong> <span class="text-bone/65" data-i18n="ig_posts">Posts</span></span>
+                  <span><strong class="text-cream font-bold">32.4K</strong> <span class="text-bone/65" data-i18n="ig_followers">Followers</span></span>
                 </div>
-                <span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold text-stage font-bold text-xs sm:text-sm">
+                <span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold text-stage font-extrabold text-xs sm:text-sm">
                   <span data-i18n="ig_open_cta">Follow on Instagram</span>
-                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  <span>↗</span>
                 </span>
               </div>
             </a>
 
-            <!-- Right Stack: YouTube + Horchata Film + Direct Booking Contact -->
+            <!-- Secondary Channels -->
             <div class="lg:col-span-5 flex flex-col gap-4">
               <a href="https://www.youtube.com/watch?v=29JHePGAPLQ" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-bone p-5 border border-ink/10 card-lift flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
-                  <span class="w-11 h-11 rounded-xl bg-ink text-gold flex items-center justify-center shrink-0">
+                  <span class="w-11 h-11 rounded-xl bg-wine text-gold flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
                   </span>
                   <div>
-                    <h3 class="font-display font-bold text-base sm:text-lg text-ink" data-i18n="yt_card_title">YouTube · Stand-Up &amp; Podcasts</h3>
-                    <p class="text-xs sm:text-sm text-muted" data-i18n="yt_card_sub">Watch "El WiFi: Comedia, Vida y Conexiones"</p>
+                    <h3 class="font-display font-bold text-lg text-ink" data-i18n="yt_card_title">YouTube · Comedia, Vida y Conexiones</h3>
+                    <p class="text-xs sm:text-sm text-muted" data-i18n="yt_card_sub">Full Spanish interview &amp; stand-up stories</p>
                   </div>
                 </div>
                 <span class="text-ink font-bold text-sm shrink-0">↗</span>
               </a>
 
-              <a href="https://www.youtube.com/watch?v=97pXT6TUXpo" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-bone p-5 border border-ink/10 card-lift flex items-center justify-between gap-4">
+              <a href="https://www.instagram.com/horchatawithoatmilk/" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-bone p-5 border border-ink/10 card-lift flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
-                  <span class="w-11 h-11 rounded-xl bg-sageDark text-bone flex items-center justify-center shrink-0">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M17 3v18"/><path d="M3 12h18"/></svg>
+                  <span class="w-11 h-11 rounded-xl bg-sageDark text-cream flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>
                   </span>
                   <div>
-                    <h3 class="font-display font-bold text-base sm:text-lg text-ink">@horchatawithoatmilk</h3>
-                    <p class="text-xs sm:text-sm text-muted" data-i18n="film_card_sub">Featured Indie Comedy Film · Watch Official Trailer</p>
+                    <h3 class="font-display font-bold text-lg text-ink">@horchatawithoatmilk</h3>
+                    <p class="text-xs sm:text-sm text-muted" data-i18n="film_card_sub">Official Film Instagram &amp; Screening Updates</p>
                   </div>
                 </div>
                 <span class="text-ink font-bold text-sm shrink-0">↗</span>
@@ -370,11 +494,11 @@
               <a href="#book" class="rounded-2xl bg-sand p-5 border border-ink/15 card-lift flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
                   <span class="w-11 h-11 rounded-xl bg-gold text-stage flex items-center justify-center shrink-0">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                   </span>
                   <div>
-                    <h3 class="font-display font-bold text-base sm:text-lg text-ink" data-i18n="rep_card_title">Management &amp; Press Line</h3>
-                    <p class="text-xs sm:text-sm text-muted" data-i18n="rep_card_sub">Direct to Carlos · Clubs, Private Events &amp; Casting</p>
+                    <h3 class="font-display font-bold text-lg text-ink" data-i18n="rep_card_title">Management &amp; Press Desk</h3>
+                    <p class="text-xs sm:text-sm text-muted" data-i18n="rep_card_sub">Direct to Carlos · Bookings, Press &amp; Casting</p>
                   </div>
                 </div>
                 <span class="text-ink font-bold text-sm shrink-0">→</span>
@@ -384,115 +508,75 @@
         </div>
       </section>
 
-      <!-- CLIPS SCREENING ROOM: Dark Stage Contrast -->
-      <section id="clips" class="py-16 sm:py-24 bg-stage text-bone border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-            <div>
-              <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-bone" data-i18n="clips_heading">Clips &amp; Screen Credits</h2>
-              <p class="text-sm sm:text-base text-bone/70 mt-2" data-i18n="clips_sub">Tap to play instant-load highlights—no login walls.</p>
-            </div>
-            <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-gold hover:text-bone inline-flex items-center gap-1.5 transition-colors">
-              <span data-i18n="clips_ig_link">More reels on @michaelwifilopez</span>
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-            </a>
-          </div>
-
-          <div id="clipsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-7"></div>
-        </div>
-      </section>
-
-      <!-- MERCH LOOKBOOK: 6 Print-on-Demand Drops -->
-      <section id="merch" class="py-16 sm:py-24 bg-bone border-b border-ink/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-            <div>
-              <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-ink" data-i18n="merch_heading">El Wi-Fi Merch</h2>
-              <p class="text-sm sm:text-base text-muted mt-2 max-w-xl" data-i18n="merch_sub">
-                Official Long Beach comedy gear printed and shipped on demand worldwide.
-              </p>
-            </div>
-            <div id="merchFilterBar" class="flex flex-wrap items-center gap-2" role="group" aria-label="Merch categories">
-              <button type="button" data-merch-cat="all" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-ink text-bone border border-ink btn-press" data-i18n="merch_cat_all">All Drops (6)</button>
-              <button type="button" data-merch-cat="apparel" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_apparel">Apparel</button>
-              <button type="button" data-merch-cat="headwear" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_headwear">Headwear</button>
-              <button type="button" data-merch-cat="accessories" class="merch-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-ink border border-ink/15 hover:border-ink btn-press" data-i18n="merch_cat_accessories">Mugs &amp; Stickers</button>
-            </div>
-          </div>
-
-          <div id="merchContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 tabular-nums"></div>
-        </div>
-      </section>
-
-      <!-- BIO & INDUSTRY EPK -->
-      <section id="about" class="py-16 sm:py-24 bg-white border-b border-ink/10">
+      <!-- BIO & EPK -->
+      <section id="about" class="py-16 sm:py-24 bg-wine text-cream border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div class="lg:col-span-7">
-            <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-ink mb-6" data-i18n="about_heading">Long Beach Roots, Bilingual Punchlines</h2>
-            <p class="text-base sm:text-lg text-ink/85 leading-relaxed mb-4" data-i18n="about_p1">
-              Michael Lopez—known onstage and online as "El Wi-Fi"—connects rooms instantly with fast crowd work, family stories, and Southern California neighborhood humor in English and Spanish.
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-cream mb-6" data-i18n="about_heading">From Long Beach to the Stage.</h2>
+            <p class="text-base sm:text-lg text-bone/90 leading-relaxed mb-4" data-i18n="about_p1">
+              Michael Lopez, known onstage and online as “El Wi-Fi,” is a Long Beach stand-up comedian and actor whose sets blend family stories, neighborhood observations, and fast-moving crowd work in English and Spanish.
             </p>
-            <p class="text-base sm:text-lg text-ink/85 leading-relaxed mb-8" data-i18n="about_p2">
-              Alongside regular comedy sets across Long Beach, Downey, and Los Angeles, Michael acts in independent film and television, including the Los Angeles Latino comedy Horchata with Oatmilk.
+            <p class="text-base sm:text-lg text-bone/90 leading-relaxed mb-8" data-i18n="about_p2">
+              He performs across Southern California comedy rooms and works on camera in independent film, television, and music videos, including the Los Angeles indie dramedy Horchata with Oatmilk.
             </p>
 
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div class="bg-bone rounded-2xl p-5 border border-ink/10">
-                <p class="text-xs font-bold uppercase tracking-wider text-muted mb-1" data-i18n="epk_base_label">Home Base</p>
-                <p class="font-display font-extrabold text-lg text-ink">Long Beach, CA</p>
+              <div class="bg-stage/60 rounded-2xl p-5 border border-white/15">
+                <p class="text-xs font-bold uppercase tracking-wider text-gold mb-1" data-i18n="epk_base_label">Home Base</p>
+                <p class="font-display font-bold text-lg text-cream">Long Beach, CA</p>
               </div>
-              <div class="bg-bone rounded-2xl p-5 border border-ink/10">
-                <p class="text-xs font-bold uppercase tracking-wider text-muted mb-1" data-i18n="epk_lang_label">Sets</p>
-                <p class="font-display font-extrabold text-lg text-ink" data-i18n="epk_lang_val">English &amp; Español</p>
+              <div class="bg-stage/60 rounded-2xl p-5 border border-white/15">
+                <p class="text-xs font-bold uppercase tracking-wider text-gold mb-1" data-i18n="epk_lang_label">Languages</p>
+                <p class="font-display font-bold text-lg text-cream" data-i18n="epk_lang_val">English &amp; Español</p>
               </div>
-              <div class="bg-bone rounded-2xl p-5 border border-ink/10">
-                <p class="text-xs font-bold uppercase tracking-wider text-muted mb-1" data-i18n="epk_film_label">Screen Credit</p>
-                <p class="font-display font-extrabold text-lg text-ink">Horchata with Oatmilk</p>
+              <div class="bg-stage/60 rounded-2xl p-5 border border-white/15">
+                <p class="text-xs font-bold uppercase tracking-wider text-gold mb-1" data-i18n="epk_film_label">Film &amp; Video</p>
+                <p class="font-display font-bold text-lg text-cream">Horchata with Oatmilk</p>
               </div>
             </div>
           </div>
 
-          <div class="lg:col-span-5 bg-bone rounded-2xl p-6 sm:p-8 border border-ink/10">
-            <h3 class="font-display font-extrabold text-2xl text-ink mb-4" data-i18n="epk_card_title">For Bookers &amp; Casting</h3>
-            <ul class="space-y-3.5 text-sm sm:text-base text-ink/80 mb-7">
+          <div class="lg:col-span-5 bg-stage rounded-2xl p-6 sm:p-8 border border-white/15">
+            <h3 class="font-display font-bold text-2xl text-cream mb-4" data-i18n="epk_card_title">For Bookers &amp; Casting</h3>
+            <ul class="space-y-3.5 text-sm sm:text-base text-bone/80 mb-7">
               <li class="flex items-start gap-3">
                 <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
                 <span data-i18n="epk_b1">Club weekends, theater openers, private/corporate events, and bilingual hosting.</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
-                <span data-i18n="epk_b2">Independent film, commercial, sketch, and comedic acting representation.</span>
+                <span data-i18n="epk_b2">Independent film, music video cameos, commercial, and comedic acting roles.</span>
               </li>
               <li class="flex items-start gap-3">
                 <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
-                <span data-i18n="epk_b3">Represented directly by Carlos — fast holds, tech rider simplicity, and promo assets ready.</span>
+                <span data-i18n="epk_b3">Represented directly by Carlos — fast date holds and promo assets ready.</span>
               </li>
             </ul>
-            <a href="#book" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-ink text-bone font-bold text-sm btn-press hover:bg-ink/90" data-i18n="epk_cta">Send Booking Inquiry</a>
+            <a href="#book" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-gold hover:bg-goldDark text-stage font-extrabold text-sm btn-press" data-i18n="epk_cta">Send Booking Inquiry</a>
           </div>
         </div>
       </section>
 
-      <!-- BOOKING DESK: Agent-Routed Form + Deterministic Fallback -->
-      <section id="book" class="py-16 sm:py-24 bg-stage text-bone">
+      <!-- BOOKING DESK: Carlos Agent Form + Backup Email -->
+      <section id="book" class="py-16 sm:py-24 bg-stage text-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div class="lg:col-span-5">
-            <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-bone mb-4" data-i18n="book_heading">Book Michael Lopez</h2>
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-cream mb-4" data-i18n="book_heading">Bring El Wi-Fi to Your Show.</h2>
             <p class="text-sm sm:text-base text-bone/75 leading-relaxed mb-7" data-i18n="book_sub">
-              All club bookings, private shows, brand collaborations, and casting inquiries go directly to Michael's agent, Carlos, and record to a backup ledger so nothing gets missed.
+              All comedy clubs, private events, bilingual hosting, casting, music videos, and brand inquiries route straight to Michael’s agent, Carlos, with automatic backup logging.
             </p>
 
             <div class="rounded-2xl bg-stageCard border border-white/15 p-6">
               <p class="text-xs uppercase tracking-wider text-bone/60 font-bold mb-1.5" data-i18n="book_direct_label">Direct Agent Email (Carlos)</p>
               <p class="font-mono text-sm sm:text-base text-gold font-bold break-all mb-4">booking@elwificomedy.example</p>
               <div class="flex flex-wrap gap-2.5">
-                <button id="copyEmailBtn" type="button" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-gold hover:text-stage text-bone text-xs font-bold btn-press" data-i18n="book_copy_btn">Copy Email</button>
-                <a href="mailto:booking@elwificomedy.example?subject=Booking%20Inquiry%20-%20Michael%20Lopez" class="px-4 py-2.5 rounded-xl border border-white/20 hover:border-gold text-bone text-xs font-bold btn-press" data-i18n="book_mailto_btn">Open Mail App</a>
+                <button id="copyEmailBtn" type="button" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-gold hover:text-stage text-cream text-xs font-bold btn-press" data-i18n="book_copy_btn">Copy Email</button>
+                <a href="mailto:booking@elwificomedy.example?subject=Booking%20Inquiry%20-%20Michael%20Lopez" class="px-4 py-2.5 rounded-xl border border-white/20 hover:border-gold text-cream text-xs font-bold btn-press" data-i18n="book_mailto_btn">Open Mail App</a>
               </div>
             </div>
           </div>
 
-          <div class="lg:col-span-7 bg-bone text-ink rounded-2xl p-6 sm:p-8 shadow-2xl">
+          <div class="lg:col-span-7 bg-cream text-ink rounded-2xl p-6 sm:p-8 shadow-2xl">
             <form id="bookingForm" novalidate class="space-y-4">
               <div class="hidden" aria-hidden="true">
                 <label for="websiteHp">Website</label>
@@ -505,8 +589,8 @@
                   <select id="inquiryType" name="inquiryType" required class="w-full rounded-xl border border-ink/20 bg-white px-3.5 py-3 text-sm font-semibold text-ink focus:outline-none focus:border-ink">
                     <option value="Stand-Up Club" data-i18n="opt_club">Stand-Up Club / Venue</option>
                     <option value="Private / Corporate" data-i18n="opt_private">Private / Corporate Event</option>
-                    <option value="Acting / Casting" data-i18n="opt_casting">Acting / Casting</option>
-                    <option value="Brand / Social" data-i18n="opt_brand">Brand / Social Promo</option>
+                    <option value="Acting / Music Video" data-i18n="opt_casting">Acting / Music Video / Casting</option>
+                    <option value="Brand / Social" data-i18n="opt_brand">Brand / Social Collaboration</option>
                   </select>
                 </div>
                 <div>
@@ -528,7 +612,7 @@
 
               <div>
                 <label for="bookingNotes" class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5" data-i18n="form_notes_label">Event Details / Set Length / Budget</label>
-                <textarea id="bookingNotes" name="bookingNotes" rows="3" placeholder="Set length, clean vs. club set, audience size, or role details..." data-i18n-placeholder="form_notes_ph" class="w-full rounded-xl border border-ink/20 bg-white px-3.5 py-3 text-sm text-ink placeholder:text-muted/65 focus:outline-none focus:border-ink"></textarea>
+                <textarea id="bookingNotes" name="bookingNotes" rows="3" placeholder="Set length, English/Spanish preference, audience size, or role details..." data-i18n-placeholder="form_notes_ph" class="w-full rounded-xl border border-ink/20 bg-white px-3.5 py-3 text-sm text-ink placeholder:text-muted/65 focus:outline-none focus:border-ink"></textarea>
               </div>
 
               <p id="formError" class="hidden text-sm font-semibold text-red-800 bg-red-100 border border-red-300 rounded-xl px-4 py-3" role="alert"></p>
@@ -538,7 +622,7 @@
                 <p class="text-muted text-xs" id="formSuccessDetail"></p>
               </div>
 
-              <button type="submit" class="w-full py-4 px-6 rounded-xl bg-gold hover:bg-goldDark text-stage font-bold text-sm sm:text-base btn-press shadow-md" data-i18n="form_submit_btn">
+              <button type="submit" class="w-full py-4 px-6 rounded-xl bg-gold hover:bg-goldDark text-stage font-extrabold text-sm sm:text-base btn-press shadow-md" data-i18n="form_submit_btn">
                 Send Inquiry to Agent
               </button>
             </form>
@@ -547,18 +631,19 @@
       </section>
     </main>
 
-    <!-- FOOTER WITH FULL SOCIAL BAR -->
+    <!-- FOOTER -->
     <footer class="bg-stage border-t border-white/10 py-10 text-bone/70">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-xs">
         <div class="flex items-center gap-3">
-          <span class="font-display font-extrabold text-sm text-bone">EL WI-FI</span>
+          <img src="assets/el-wifi-bread-cash-alpha.webp" alt="" class="w-7 h-7 object-contain" />
+          <span class="font-display font-bold text-sm text-cream">El Wi-Fi</span>
           <span>© 2026 Michael Lopez · Long Beach, CA</span>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-5 font-semibold">
-          <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Instagram (@michaelwifilopez)</a>
+          <a href="https://www.instagram.com/michaelwifilopez/" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">@michaelwifilopez</a>
           <a href="https://www.youtube.com/watch?v=29JHePGAPLQ" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">YouTube</a>
-          <a href="https://www.youtube.com/watch?v=97pXT6TUXpo" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Horchata with Oatmilk</a>
-          <button id="openAgentFooterBtn" type="button" class="px-3 py-1.5 rounded-lg border border-white/15 bg-white/5 text-bone hover:border-gold btn-press" data-i18n="footer_agent_btn">Agent Sheet Mode</button>
+          <a href="https://www.instagram.com/horchatawithoatmilk/" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">@horchatawithoatmilk</a>
+          <button id="openAgentFooterBtn" type="button" class="px-3 py-1.5 rounded-lg border border-white/15 bg-white/5 text-cream hover:border-gold btn-press" data-i18n="footer_agent_btn">Agent Sheet Mode</button>
         </div>
       </div>
     </footer>
@@ -566,10 +651,10 @@
 
   <!-- VIDEO MODAL -->
   <div id="videoModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
-    <div class="bg-stageCard text-bone rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-white/15">
+    <div class="bg-stageCard text-cream rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-white/15">
       <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
         <h3 id="videoModalTitle" class="font-display font-bold text-base sm:text-lg truncate pr-4"></h3>
-        <button id="closeVideoModal" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-bone font-bold" aria-label="Close video">✕</button>
+        <button id="closeVideoModal" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-cream font-bold" aria-label="Close video">✕</button>
       </div>
       <div class="aspect-video bg-black relative">
         <iframe id="videoIframe" class="w-full h-full" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -581,20 +666,65 @@
     </div>
   </div>
 
-  <!-- MERCH PRINT-ON-DEMAND MODAL -->
+  <!-- PRODUCT QUICK-VIEW & PRINT-ON-DEMAND DETAIL MODAL (Preserves merchModal IDs) -->
   <div id="merchModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="merchModalTitle">
-    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
-      <div class="flex items-center justify-between px-5 py-4 border-b border-ink/10">
+    <div class="bg-cream rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-ink/15">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-ink/10 bg-white">
         <h3 id="merchModalTitle" class="font-display font-bold text-lg text-ink"></h3>
         <button id="closeMerchModal" type="button" class="w-8 h-8 rounded-lg bg-bone hover:bg-sand flex items-center justify-center text-ink font-bold" aria-label="Close merch preview">✕</button>
       </div>
-      <div class="p-5 space-y-4">
-        <p id="merchModalSummary" class="text-sm font-bold text-ink tabular-nums"></p>
-        <div class="rounded-xl bg-bone p-4 border border-ink/10 text-xs text-muted space-y-1.5">
-          <p class="font-bold text-ink" data-i18n="merch_pod_title">Zero-Inventory Print-on-Demand Checkout</p>
-          <p data-i18n="merch_pod_desc">When connected to your live store (Fourthwall or Printful on shop.yourdomain.com), this button routes directly to checkout—handling printing, shipping, sales tax, and returns automatically.</p>
+      <div class="p-5 sm:p-6 space-y-4">
+        <div class="aspect-[4/3] rounded-xl overflow-hidden bg-sand border border-ink/10">
+          <img id="merchModalImg" src="" alt="" class="w-full h-full object-cover" />
         </div>
-        <button id="merchModalDoneBtn" type="button" class="w-full py-3 rounded-xl bg-ink text-bone font-bold text-sm btn-press" data-i18n="merch_modal_close">Back to Merch</button>
+        <div class="flex items-center justify-between">
+          <p id="merchModalSummary" class="text-base font-extrabold text-ink tabular-nums"></p>
+          <span id="merchModalSpec" class="text-xs font-semibold text-sageDark bg-sage/15 px-2.5 py-1 rounded-full"></span>
+        </div>
+        <p id="merchModalDesc" class="text-sm text-muted leading-relaxed"></p>
+        <div class="flex gap-2.5 pt-2">
+          <button id="merchModalAddBagBtn" type="button" class="flex-1 py-3.5 rounded-xl bg-gold hover:bg-goldDark text-stage font-extrabold text-sm btn-press" data-i18n="merch_add_bag">Add to Bag</button>
+          <button id="merchModalDoneBtn" type="button" class="px-4 py-3.5 rounded-xl border border-ink/20 text-ink font-bold text-sm btn-press" data-i18n="merch_modal_close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE MERCH SHOPPING BAG DRAWER -->
+  <div id="cartModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex justify-end" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+    <div class="bg-cream w-full max-w-md h-full flex flex-col shadow-2xl border-l border-ink/15">
+      <div class="px-5 py-4 bg-stage text-cream flex items-center justify-between">
+        <div>
+          <h3 id="cartModalTitle" class="font-display font-bold text-lg" data-i18n="bag_title">Long Beach Goods Bag</h3>
+          <p class="text-xs text-gold font-medium" data-i18n="bag_sub">Print-on-Demand Official Drop</p>
+        </div>
+        <button id="closeCartModal" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-cream font-bold" aria-label="Close bag">✕</button>
+      </div>
+
+      <!-- Free U.S. Shipping Progress Bar ($75 Threshold) -->
+      <div class="px-5 py-3 bg-sand/70 border-b border-ink/10 text-xs">
+        <p id="cartShippingText" class="font-bold text-ink mb-1.5 tabular-nums"></p>
+        <div class="w-full h-2 rounded-full bg-white overflow-hidden border border-ink/10">
+          <div id="cartShippingBar" class="h-full bg-sage transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Bag Items -->
+      <div id="cartItemsList" class="flex-1 overflow-y-auto p-5 space-y-3 tabular-nums"></div>
+
+      <!-- Bag Footer + Print-on-Demand Storefront Handoff -->
+      <div class="p-5 bg-white border-t border-ink/10 space-y-3">
+        <div class="flex items-center justify-between text-base font-extrabold text-ink tabular-nums">
+          <span data-i18n="bag_subtotal_label">Estimated Subtotal</span>
+          <span id="cartSubtotal">$0</span>
+        </div>
+        <div id="cartCheckoutNotice" class="hidden rounded-xl bg-bone p-3.5 border border-gold text-xs text-ink space-y-1">
+          <p class="font-bold text-ink" data-i18n="merch_pod_title">Ready for Fourthwall / Printful Storefront</p>
+          <p class="text-muted" data-i18n="merch_pod_desc">Once connected to shop.yourdomain.com, your bag hands off directly to hosted checkout with automated printing, taxes, and worldwide shipping.</p>
+        </div>
+        <button id="cartCheckoutBtn" type="button" class="w-full py-3.5 px-5 rounded-xl bg-gold hover:bg-goldDark text-stage font-extrabold text-sm btn-press shadow-sm" data-i18n="bag_checkout_btn">
+          Proceed to Storefront Checkout
+        </button>
       </div>
     </div>
   </div>
@@ -602,12 +732,12 @@
   <!-- AGENT SHEET MODE DRAWER -->
   <div id="agentModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="agentModalTitle">
     <div class="bg-bone rounded-t-2xl sm:rounded-2xl max-w-2xl w-full max-h-[90dvh] flex flex-col overflow-hidden shadow-2xl border border-ink/15">
-      <div class="flex items-center justify-between px-5 py-4 bg-stage text-bone">
+      <div class="flex items-center justify-between px-5 py-4 bg-stage text-cream">
         <div>
           <h3 id="agentModalTitle" class="font-display font-bold text-lg" data-i18n="agent_title">Agent Sheet Mode (Carlos)</h3>
           <p class="text-xs text-bone/70" data-i18n="agent_sub">Test sub-60s show updates, schema validation, and the backup Booking Leads log.</p>
         </div>
-        <button id="closeAgentModal" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-bone font-bold" aria-label="Close Agent Mode">✕</button>
+        <button id="closeAgentModal" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-cream font-bold" aria-label="Close Agent Mode">✕</button>
       </div>
 
       <div class="p-5 overflow-y-auto space-y-6">
@@ -624,8 +754,8 @@
               <option value="free">Free / Gratis</option>
               <option value="tba">TBA / Por Confirmar</option>
             </select>
-            <input id="newShowUrl" type="url" placeholder="https://tickets.example.com" class="rounded-lg border border-ink/20 px-3 py-2 text-sm bg-bone/50" />
-            <button type="submit" class="sm:col-span-2 py-2.5 rounded-lg bg-gold text-stage font-bold text-sm btn-press hover:bg-goldDark" data-i18n="agent_add_btn">Publish Show Row Live</button>
+            <input id="newShowUrl" type="url" placeholder="https://www.eventbrite.com/..." class="rounded-lg border border-ink/20 px-3 py-2 text-sm bg-bone/50" />
+            <button type="submit" class="sm:col-span-2 py-2.5 rounded-lg bg-gold text-stage font-extrabold text-sm btn-press hover:bg-goldDark" data-i18n="agent_add_btn">Publish Show Row Live</button>
           </form>
         </div>
 
@@ -634,8 +764,8 @@
             <h4 class="font-display font-bold text-sm text-ink" data-i18n="agent_rows_title">Shows Tab Rows</h4>
             <div class="flex flex-wrap gap-2">
               <button id="clearShowsBtn" type="button" class="text-xs font-semibold px-2.5 py-1 rounded border border-ink/15 hover:border-ink" data-i18n="agent_test_empty">Test Empty State</button>
-              <button id="resetShowsBtn" type="button" class="text-xs font-semibold px-2.5 py-1 rounded bg-bone border border-ink/15 hover:border-ink" data-i18n="agent_reset_sample">Restore Sample</button>
-              <button id="downloadCsvBtn" type="button" class="text-xs font-semibold px-2.5 py-1 rounded bg-ink text-bone" data-i18n="agent_csv_btn">Download Sheet CSV</button>
+              <button id="resetShowsBtn" type="button" class="text-xs font-semibold px-2.5 py-1 rounded bg-bone border border-ink/15 hover:border-ink" data-i18n="agent_reset_sample">Restore Verified Dates</button>
+              <button id="downloadCsvBtn" type="button" class="text-xs font-semibold px-2.5 py-1 rounded bg-ink text-cream" data-i18n="agent_csv_btn">Download Sheet CSV</button>
             </div>
           </div>
           <div id="agentShowsList" class="space-y-2 text-xs"></div>
@@ -650,93 +780,121 @@
   </div>
 
   <!-- TOAST -->
-  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-stage text-bone text-xs font-bold shadow-2xl border border-gold"></div>
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-stage text-cream text-xs font-bold shadow-2xl border border-gold"></div>
 
   <script>
     (function () {
       const I18N = {
         en: {
           nav_shows: 'Shows',
+          nav_clips: 'On Screen',
+          nav_merch: 'Long Beach Goods',
           nav_socials: 'Socials',
-          nav_clips: 'Watch',
-          nav_merch: 'Merch',
           nav_about: 'Bio',
           nav_book: 'Book Michael',
-          hero_title_1: 'Michael Lopez',
-          hero_title_2: '"El Wi-Fi"',
-          hero_sub: 'Long Beach stand-up comedian and actor delivering sharp crowd work and neighborhood stories in English and Spanish—onstage across SoCal and onscreen in Horchata with Oatmilk.',
-          cta_shows: 'See Live Show Dates',
-          cta_book: 'Book Michael / Casting',
-          hero_yt_pill: 'YouTube · "El WiFi"',
-          hero_stub_sub: 'Long Beach · SoCal · Bilingual EN/ES',
-          shows_heading: 'Upcoming Shows',
-          shows_tz_note: 'Pacific Time · Past dates drop off automatically',
+          hero_title_1: 'Michael Lopez · Long Beach, CA',
+          hero_title_2: 'EL WI-FI',
+          hero_sub: 'Neighborhood stories, sharp crowd work, and bilingual stand-up in English and Spanish—live across Southern California and onscreen in Horchata with Oatmilk.',
+          cta_shows: 'Tickets & Live Dates',
+          cta_merch: 'Shop Long Beach Goods',
+          cta_book: 'Book / Casting',
+          hero_yt_pill: 'YouTube · “El WiFi”',
+          hero_stub_sub: 'The $5 Dollar Showdown · Eventbrite',
+          mq_1: 'Live Stand-Up',
+          mq_2: 'Film & Music Videos',
+          mq_3: 'Long Beach Goods',
+          mq_4: 'English & Español',
+          shows_heading: 'See You at the Show.',
+          shows_tz_note: 'Pacific Time · Past dates hide automatically',
           shows_agent_link: 'Agent Sheet Mode',
-          shows_private_note: 'Looking to book a club weekend, private party, corporate event, or bilingual host spot? Open dates are handled directly through management.',
+          shows_ig_title: 'Pop-Up Sets & Show Flyers',
+          shows_ig_sub: 'Follow @michaelwifilopez for last-minute SoCal lineups and guest spots.',
+          shows_ig_cta: 'Follow on IG',
+          shows_book_title: 'Book a Club or Private Date',
+          shows_private_note: 'Weekend holds, private events, and bilingual hosting go straight to Carlos.',
           shows_inquire_cta: 'Request Dates',
           shows_empty_title: 'New show dates dropping soon.',
-          shows_empty_sub: 'Follow @michaelwifilopez on Instagram for pop-up spots or send a booking request to Carlos.',
-          status_on_sale: 'Get Tickets',
+          shows_empty_sub: 'Follow @michaelwifilopez on Instagram for new flyers or send a booking request to Carlos.',
+          status_on_sale: 'Details & Tickets',
           status_sold_out: 'Sold Out',
           status_free: 'Free Show',
           status_tba: 'Info Soon',
-          socials_heading: 'Follow El Wi-Fi Online',
-          socials_sub: 'Daily reels, crowd-work clips, podcast sit-downs, and movie updates.',
-          socials_share_btn: 'Share Profile Link',
-          ig_card_role: 'Michael Lopez · Actor / Comedian · Long Beach, CA',
-          ig_card_bio: 'Main home for daily reels, skits ("El Vitor", "1 million" highlights), pop-up SoCal show flyers, and backstage clips with over 32.4K followers.',
-          ig_posts: 'Posts',
-          ig_followers: 'Followers',
-          ig_open_cta: 'Follow on Instagram',
-          yt_card_title: 'YouTube · Stand-Up & Podcasts',
-          yt_card_sub: 'Watch "El WiFi: Comedia, Vida y Conexiones"',
-          film_card_sub: 'Featured Indie Comedy Film · Watch Official Trailer',
-          rep_card_title: 'Management & Press Line',
-          rep_card_sub: 'Direct to Carlos · Clubs, Private Events & Casting',
-          clips_heading: 'Clips & Screen Credits',
-          clips_sub: 'Tap to play instant-load highlights—no login walls.',
-          clips_ig_link: 'More reels on @michaelwifilopez',
-          clip_watch_btn: 'Play Video',
-          merch_heading: 'El Wi-Fi Merch',
-          merch_sub: 'Official Long Beach comedy gear printed and shipped on demand worldwide.',
-          merch_cat_all: 'All Drops (6)',
+          clips_heading: 'Michael on Screen.',
+          clips_sub: 'Independent film, Spanish-language sit-downs, and music video appearances.',
+          clips_ig_link: 'Watch daily reels on @michaelwifilopez',
+          clip_watch_btn: 'Watch Video',
+          mv_title: 'Music Video Appearances & Character Cameos',
+          mv_desc: 'Michael’s on-camera work spans music video appearances, viral character sketches ("El Vitor"), and independent cinema. Contact management for casting sheets and artist collaborations.',
+          mv_cta: 'Casting & Collaborations',
+          merch_heading: 'Long Beach Goods.',
+          merch_sub: 'Two signature capsules—the TMB ENT Bread & Cash streetwear drop and the custom EL WI-FI embroidered stage collection. Printed and shipped on demand.',
+          merch_bag_btn: 'View Merch Bag',
+          capsule_pill: 'Signature Stage Piece',
+          capsule_kicker: 'EL WI-FI × TMB ENT',
+          capsule_title: 'The Stage Trucker & Bread & Cash Drop',
+          capsule_desc: 'Built around Michael’s sage-and-gold stage trucker hat—rebuilt with a custom embroidered EL WI-FI signal patch—and his TMB ENT Bread & Cash mascot on heavyweight washed fleece and tees.',
+          capsule_cta: 'Add Trucker Hat — $32',
+          capsule_ship_note: 'Free U.S. shipping on $75+',
+          merch_cat_all: 'All Goods (8)',
+          merch_cat_bread: 'Bread & Cash Capsule',
           merch_cat_apparel: 'Apparel',
           merch_cat_headwear: 'Headwear',
           merch_cat_accessories: 'Mugs & Stickers',
-          merch_size_label: 'Option',
-          merch_buy_btn: 'Shop Print-on-Demand',
-          merch_pod_title: 'Zero-Inventory Print-on-Demand Checkout',
-          merch_pod_desc: 'When connected to your live store (Fourthwall or Printful on shop.yourdomain.com), this button routes directly to checkout—handling printing, shipping, sales tax, and returns automatically.',
-          merch_modal_close: 'Back to Merch',
-          about_heading: 'Long Beach Roots, Bilingual Punchlines',
-          about_p1: 'Michael Lopez—known onstage and online as "El Wi-Fi"—connects rooms instantly with fast crowd work, family stories, and Southern California neighborhood humor in English and Spanish.',
-          about_p2: 'Alongside regular comedy sets across Long Beach, Downey, and Los Angeles, Michael acts in independent film and television, including the Los Angeles Latino comedy Horchata with Oatmilk.',
+          merch_size_label: 'Select Size / Option',
+          merch_add_bag: 'Add to Bag',
+          merch_quick_view: 'Specs',
+          merch_pod_title: 'Ready for Fourthwall / Printful Storefront',
+          merch_pod_desc: 'Once connected to shop.yourdomain.com, your bag hands off directly to hosted checkout with automated printing, taxes, and worldwide shipping.',
+          merch_modal_close: 'Close',
+          bag_title: 'Long Beach Goods Bag',
+          bag_sub: 'Print-on-Demand Official Drop',
+          bag_empty: 'Your merch bag is empty. Add a piece from Long Beach Goods to test the checkout flow.',
+          bag_ship_away: 'Add ${amt} more for free U.S. shipping',
+          bag_ship_unlocked: 'Free U.S. shipping unlocked!',
+          bag_subtotal_label: 'Estimated Subtotal',
+          bag_checkout_btn: 'Proceed to Storefront Checkout',
+          socials_heading: 'Follow El Wi-Fi',
+          socials_sub: 'Daily reels, interviews, show flyers, and Horchata with Oatmilk updates.',
+          socials_share_btn: 'Share Website Link',
+          ig_card_role: 'Michael Lopez · Actor / Comedian · Long Beach, CA',
+          ig_card_bio: 'Daily reels, original characters ("El Vitor", "1 million"), SoCal show announcements, and behind-the-scenes clips with 32.4K+ followers.',
+          ig_posts: 'Posts',
+          ig_followers: 'Followers',
+          ig_open_cta: 'Follow on Instagram',
+          yt_card_title: 'YouTube · Comedia, Vida y Conexiones',
+          yt_card_sub: 'Full Spanish interview & stand-up stories',
+          film_card_sub: 'Official Film Instagram & Screening Updates',
+          rep_card_title: 'Management & Press Desk',
+          rep_card_sub: 'Direct to Carlos · Bookings, Press & Casting',
+          about_heading: 'From Long Beach to the Stage.',
+          about_p1: 'Michael Lopez, known onstage and online as “El Wi-Fi,” is a Long Beach stand-up comedian and actor whose sets blend family stories, neighborhood observations, and fast-moving crowd work in English and Spanish.',
+          about_p2: 'He performs across Southern California comedy rooms and works on camera in independent film, television, and music videos, including the Los Angeles indie dramedy Horchata with Oatmilk.',
           epk_base_label: 'Home Base',
-          epk_lang_label: 'Sets',
+          epk_lang_label: 'Languages',
           epk_lang_val: 'English & Español',
-          epk_film_label: 'Screen Credit',
+          epk_film_label: 'Film & Video',
           epk_card_title: 'For Bookers & Casting',
           epk_b1: 'Club weekends, theater openers, private/corporate events, and bilingual hosting.',
-          epk_b2: 'Independent film, commercial, sketch, and comedic acting representation.',
-          epk_b3: 'Represented directly by Carlos — fast holds, tech rider simplicity, and promo assets ready.',
+          epk_b2: 'Independent film, music video cameos, commercial, and comedic acting roles.',
+          epk_b3: 'Represented directly by Carlos — fast date holds and promo assets ready.',
           epk_cta: 'Send Booking Inquiry',
-          book_heading: 'Book Michael Lopez',
-          book_sub: 'All club bookings, private shows, brand collaborations, and casting inquiries go directly to Michael\'s agent, Carlos, and record to a backup ledger so nothing gets missed.',
+          book_heading: 'Bring El Wi-Fi to Your Show.',
+          book_sub: 'All comedy clubs, private events, bilingual hosting, casting, music videos, and brand inquiries route straight to Michael’s agent, Carlos, with automatic backup logging.',
           book_direct_label: 'Direct Agent Email (Carlos)',
           book_copy_btn: 'Copy Email',
           book_mailto_btn: 'Open Mail App',
           form_type_label: 'Inquiry Type',
           opt_club: 'Stand-Up Club / Venue',
           opt_private: 'Private / Corporate Event',
-          opt_casting: 'Acting / Casting',
-          opt_brand: 'Brand / Social Promo',
+          opt_casting: 'Acting / Music Video / Casting',
+          opt_brand: 'Brand / Social Collaboration',
           form_date_label: 'Target Date',
           form_city_label: 'City & Venue',
           form_city_ph: 'Long Beach, CA — Venue name',
           form_contact_label: 'Your Name & Email / Phone',
           form_contact_ph: 'Alex Rivera — alex@venue.com',
           form_notes_label: 'Event Details / Set Length / Budget',
-          form_notes_ph: 'Set length, clean vs. club set, audience size, or role details...',
+          form_notes_ph: 'Set length, English/Spanish preference, audience size, or role details...',
           form_submit_btn: 'Send Inquiry to Agent',
           form_err_missing: 'Please fill in target date, city/venue, and your contact info.',
           form_ok_title: 'Inquiry logged for Carlos',
@@ -750,97 +908,126 @@
           agent_add_btn: 'Publish Show Row Live',
           agent_rows_title: 'Shows Tab Rows',
           agent_test_empty: 'Test Empty State',
-          agent_reset_sample: 'Restore Sample',
+          agent_reset_sample: 'Restore Verified Dates',
           agent_csv_btn: 'Download Sheet CSV',
           agent_leads_title: 'Booking Leads Tab (Append-Only Backup Log)',
           agent_no_leads: 'No booking inquiries logged yet. Submit the booking form to test.',
           toast_copied: 'Agent email copied to clipboard',
-          toast_shared: 'Profile info copied — ready to text to a friend',
+          toast_shared: 'Website link copied — ready to text to a friend',
+          toast_added_bag: 'Added to Long Beach Goods bag',
           toast_show_added: 'Show added — live in EN & ES',
           toast_csv_done: 'Google Sheets CSV template downloaded',
         },
         es: {
           nav_shows: 'Fechas',
+          nav_clips: 'En Pantalla',
+          nav_merch: 'Mercancía',
           nav_socials: 'Redes',
-          nav_clips: 'Videos',
-          nav_merch: 'Merch',
           nav_about: 'Bio',
           nav_book: 'Contratar',
-          hero_title_1: 'Michael Lopez',
-          hero_title_2: '"El Wi-Fi"',
-          hero_sub: 'Comediante de stand-up y actor de Long Beach con interacción rápida con el público e historias de barrio en inglés y español—en vivo por el sur de California y en el cine con Horchata with Oatmilk.',
-          cta_shows: 'Ver Próximas Fechas',
-          cta_book: 'Contrataciones / Casting',
-          hero_yt_pill: 'YouTube · "El WiFi"',
-          hero_stub_sub: 'Long Beach · SoCal · Bilingüe EN/ES',
-          shows_heading: 'Próximas Fechas',
+          hero_title_1: 'Michael Lopez · Long Beach, CA',
+          hero_title_2: 'EL WI-FI',
+          hero_sub: 'Historias del barrio, improvisación con el público y stand-up bilingüe en inglés y español—en vivo por el sur de California y en el cine con Horchata with Oatmilk.',
+          cta_shows: 'Boletos y Fechas',
+          cta_merch: 'Ver Mercancía Oficial',
+          cta_book: 'Contratar / Casting',
+          hero_yt_pill: 'YouTube · “El WiFi”',
+          hero_stub_sub: 'The $5 Dollar Showdown · Eventbrite',
+          mq_1: 'Stand-Up en Vivo',
+          mq_2: 'Cine y Videos Musicales',
+          mq_3: 'Long Beach Goods',
+          mq_4: 'Inglés y Español',
+          shows_heading: 'Nos Vemos en el Show.',
           shows_tz_note: 'Hora del Pacífico · Fechas pasadas se ocultan solas',
           shows_agent_link: 'Modo Agente (Sheet)',
-          shows_private_note: '¿Buscas fechas para clubes, fiestas privadas, eventos corporativos o conducción bilingüe? La disponibilidad se confirma directo con su agente.',
+          shows_ig_title: 'Shows Sorpresa y Flyers',
+          shows_ig_sub: 'Sigue a @michaelwifilopez para carteleras nuevas en el sur de California.',
+          shows_ig_cta: 'Seguir en IG',
+          shows_book_title: 'Contrata una Fecha o Evento',
+          shows_private_note: 'Clubes, fiestas privadas y conducción bilingüe directo con Carlos.',
           shows_inquire_cta: 'Consultar Fechas',
           shows_empty_title: 'Nuevas fechas muy pronto.',
-          shows_empty_sub: 'Sigue a @michaelwifilopez en Instagram para shows sorpresa o envía solicitud a Carlos.',
-          status_on_sale: 'Boletos',
+          shows_empty_sub: 'Sigue a @michaelwifilopez en Instagram o envía solicitud a Carlos.',
+          status_on_sale: 'Detalles y Boletos',
           status_sold_out: 'Agotado',
           status_free: 'Entrada Libre',
           status_tba: 'Pronto',
-          socials_heading: 'Sigue a El Wi-Fi en Redes',
-          socials_sub: 'Reels diarios, clips con el público, entrevistas en podcast y noticias de cine.',
-          socials_share_btn: 'Compartir Perfil',
-          ig_card_role: 'Michael Lopez · Actor / Comediante · Long Beach, CA',
-          ig_card_bio: 'Canal principal de reels diarios, personajes ("El Vitor", "1 million"), flyers de shows en el sur de California y detrás de cámaras con más de 32.4K seguidores.',
-          ig_posts: 'Publicaciones',
-          ig_followers: 'Seguidores',
-          ig_open_cta: 'Seguir en Instagram',
-          yt_card_title: 'YouTube · Stand-Up y Entrevistas',
-          yt_card_sub: 'Mira "El WiFi: Comedia, Vida y Conexiones"',
-          film_card_sub: 'Comedia Independiente · Ver Tráiler Oficial',
-          rep_card_title: 'Agente y Prensa',
-          rep_card_sub: 'Directo con Carlos · Clubes, Eventos y Casting',
-          clips_heading: 'Clips y Créditos de Cine',
-          clips_sub: 'Reproduce momentos destacados al instante y sin bloqueos.',
-          clips_ig_link: 'Más reels en @michaelwifilopez',
-          clip_watch_btn: 'Ver Video',
-          merch_heading: 'Merch de El Wi-Fi',
-          merch_sub: 'Mercancía oficial desde Long Beach impresa y enviada bajo demanda.',
-          merch_cat_all: 'Todo (6)',
+          clips_heading: 'Michael en Pantalla.',
+          clips_sub: 'Cine independiente, entrevistas en español y videos musicales.',
+          clips_ig_link: 'Mira reels diarios en @michaelwifilopez',
+          clip_watch_btn: 'Reproducir',
+          mv_title: 'Videos Musicales y Colaboraciones',
+          mv_desc: 'El trabajo frente a cámara de Michael incluye apariciones en videos musicales, personajes virales ("El Vitor") y cine independiente. Contacta a su agente para casting.',
+          mv_cta: 'Casting y Colaboraciones',
+          merch_heading: 'De Long Beach.',
+          merch_sub: 'Dos colecciones oficiales: la cápsula Bread & Cash de TMB ENT y la línea bordada EL WI-FI del escenario. Impresión y envío bajo demanda.',
+          merch_bag_btn: 'Ver Bolsa',
+          capsule_pill: 'Pieza Clásica del Escenario',
+          capsule_kicker: 'EL WI-FI × TMB ENT',
+          capsule_title: 'La Gorra del Escenario y Cápsula Bread & Cash',
+          capsule_desc: 'Inspirada en la gorra verde salvia y malla dorada de Michael—con parche bordado original EL WI-FI—junto al emblema Bread & Cash en prendas gruesas.',
+          capsule_cta: 'Agregar Gorra — $32',
+          capsule_ship_note: 'Envío gratis en EE. UU. desde $75',
+          merch_cat_all: 'Todo (8)',
+          merch_cat_bread: 'Cápsula Bread & Cash',
           merch_cat_apparel: 'Ropa',
           merch_cat_headwear: 'Gorras y Gorros',
           merch_cat_accessories: 'Tazas y Stickers',
-          merch_size_label: 'Opción',
-          merch_buy_btn: 'Comprar en Tienda Oficial',
-          merch_pod_title: 'Tienda Bajo Demanda Sin Inventario',
-          merch_pod_desc: 'Al conectarse con tu tienda real (Fourthwall o Printful en shop.tudominio.com), este botón lleva directo al pago con impresión, envío e impuestos automatizados.',
-          merch_modal_close: 'Volver a Merch',
-          about_heading: 'Raíces de Long Beach, Humor Bilingüe',
-          about_p1: 'Michael Lopez—conocido en el escenario y redes como "El Wi-Fi"—conecta al instante con el público mezclando improvisación, familia y cultura del sur de California en inglés y español.',
-          about_p2: 'Además de sus shows en Long Beach, Downey y Los Ángeles, Michael actúa en cine independiente y televisión, incluyendo la comedia latina Horchata with Oatmilk.',
+          merch_size_label: 'Talla / Opción',
+          merch_add_bag: 'Agregar a la Bolsa',
+          merch_quick_view: 'Detalles',
+          merch_pod_title: 'Listo para Tienda Fourthwall / Printful',
+          merch_pod_desc: 'Al conectarse a shop.tudominio.com, tu bolsa pasa directo al pago seguro con impresión, envío e impuestos automatizados.',
+          merch_modal_close: 'Cerrar',
+          bag_title: 'Bolsa Long Beach Goods',
+          bag_sub: 'Colección Oficial Bajo Demanda',
+          bag_empty: 'Tu bolsa está vacía. Agrega una prenda de Long Beach Goods para probar.',
+          bag_ship_away: 'Agrega ${amt} más para envío gratis en EE. UU.',
+          bag_ship_unlocked: '¡Envío gratis en EE. UU. activado!',
+          bag_subtotal_label: 'Subtotal Estimado',
+          bag_checkout_btn: 'Ir al Pago en Tienda Oficial',
+          socials_heading: 'Sigue a El Wi-Fi',
+          socials_sub: 'Reels diarios, entrevistas, flyers de shows y noticias de Horchata with Oatmilk.',
+          socials_share_btn: 'Compartir Sitio Web',
+          ig_card_role: 'Michael Lopez · Actor / Comediante · Long Beach, CA',
+          ig_card_bio: 'Reels diarios, personajes originales ("El Vitor", "1 million"), anuncios de shows y detrás de cámaras con más de 32.4K seguidores.',
+          ig_posts: 'Publicaciones',
+          ig_followers: 'Seguidores',
+          ig_open_cta: 'Seguir en Instagram',
+          yt_card_title: 'YouTube · Comedia, Vida y Conexiones',
+          yt_card_sub: 'Entrevista completa en español e historias de stand-up',
+          film_card_sub: 'Instagram Oficial de la Película y Estrenos',
+          rep_card_title: 'Agente y Prensa',
+          rep_card_sub: 'Directo con Carlos · Contrataciones, Prensa y Casting',
+          about_heading: 'De Long Beach al Escenario.',
+          about_p1: 'Michael Lopez, conocido como “El Wi-Fi,” es comediante y actor de Long Beach. Su stand-up mezcla historias de familia y barrio con improvisación rápida con el público, en inglés y español.',
+          about_p2: 'Se presenta en escenarios del sur de California y actúa en cine independiente, televisión y videos musicales, incluyendo la película Horchata with Oatmilk.',
           epk_base_label: 'Ciudad Base',
-          epk_lang_label: 'Shows',
+          epk_lang_label: 'Idiomas',
           epk_lang_val: 'Inglés y Español',
-          epk_film_label: 'Crédito en Cine',
+          epk_film_label: 'Cine y Video',
           epk_card_title: 'Para Clubes y Casting',
           epk_b1: 'Fines de semana en clubes, eventos privados/corporativos y conducción bilingüe.',
-          epk_b2: 'Disponible para cine independiente, comerciales, sketch y actuación cómica.',
-          epk_b3: 'Representado directamente por Carlos — confirmación rápida y material promocional listo.',
+          epk_b2: 'Cine independiente, videos musicales, comerciales y actuación cómica.',
+          epk_b3: 'Representado directamente por Carlos — confirmación rápida y material listo.',
           epk_cta: 'Enviar Solicitud',
-          book_heading: 'Contrata a Michael Lopez',
-          book_sub: 'Todas las contrataciones para clubes, eventos privados, marcas y castings llegan directo a Carlos y quedan respaldadas automáticamente.',
+          book_heading: 'Lleva a El Wi-Fi a Tu Show.',
+          book_sub: 'Clubes de comedia, eventos privados, conducción bilingüe, casting, videos musicales y marcas llegan directo a Carlos con respaldo automático.',
           book_direct_label: 'Correo Directo del Agente (Carlos)',
           book_copy_btn: 'Copiar Correo',
           book_mailto_btn: 'Abrir Correo',
           form_type_label: 'Tipo de Evento',
           opt_club: 'Club de Comedia / Teatro',
           opt_private: 'Evento Privado / Corporativo',
-          opt_casting: 'Actuación / Casting',
-          opt_brand: 'Marca / Promoción',
+          opt_casting: 'Actuación / Video Musical / Casting',
+          opt_brand: 'Marca / Colaboración',
           form_date_label: 'Fecha Tentativa',
           form_city_label: 'Ciudad y Lugar',
           form_city_ph: 'Long Beach, CA — Nombre del lugar',
           form_contact_label: 'Tu Nombre y Correo / Teléfono',
           form_contact_ph: 'Alex Rivera — alex@lugar.com',
           form_notes_label: 'Detalles del Evento / Duración / Presupuesto',
-          form_notes_ph: 'Duración del show, tipo de público, ciudad o detalles del papel...',
+          form_notes_ph: 'Duración del show, idioma, público o detalles del papel...',
           form_submit_btn: 'Enviar Solicitud al Agente',
           form_err_missing: 'Por favor completa fecha tentativa, ciudad/lugar y tus datos de contacto.',
           form_ok_title: 'Solicitud registrada para Carlos',
@@ -854,147 +1041,185 @@
           agent_add_btn: 'Publicar Fecha en Vivo',
           agent_rows_title: 'Filas de la Pestaña Shows',
           agent_test_empty: 'Probar Sin Fechas',
-          agent_reset_sample: 'Restaurar Ejemplo',
+          agent_reset_sample: 'Restaurar Fechas',
           agent_csv_btn: 'Descargar CSV para Sheet',
           agent_leads_title: 'Registro de Solicitudes (Respaldo)',
           agent_no_leads: 'Aún no hay solicitudes registradas. Envía el formulario para probar.',
           toast_copied: 'Correo del agente copiado',
-          toast_shared: 'Enlace e info copiados — listo para enviar',
+          toast_shared: 'Enlace copiado — listo para enviar',
+          toast_added_bag: 'Agregado a la bolsa Long Beach Goods',
           toast_show_added: 'Fecha agregada — activa en EN y ES',
           toast_csv_done: 'Plantilla CSV de Google Sheets descargada',
         }
       };
 
+      // Real verified Eventbrite show shared by Michael!
       const SAMPLE_SHOWS = [
         {
-          id: 'sh-1',
-          isoDate: '2026-12-12T20:00:00-08:00',
-          venue: 'Long Beach Showcase (Sample)',
-          city: 'Long Beach, CA',
+          id: 'sh-5dollar',
+          isoDate: '2026-12-18T20:00:00-08:00',
+          venue: 'The $5 Dollar Showdown',
+          city: '6099 Sunset Blvd, Los Angeles, CA',
           status: 'on_sale',
-          ticketUrl: 'https://www.instagram.com/michaelwifilopez/'
-        },
-        {
-          id: 'sh-2',
-          isoDate: '2026-12-19T21:00:00-08:00',
-          venue: 'SoCal Bilingual Comedy Night (Sample)',
-          city: 'Downey, CA',
-          status: 'on_sale',
-          ticketUrl: 'https://www.instagram.com/michaelwifilopez/'
-        },
-        {
-          id: 'sh-3',
-          isoDate: '2027-01-09T19:30:00-08:00',
-          venue: 'Los Angeles Late Show (Sample)',
-          city: 'Los Angeles, CA',
-          status: 'tba',
-          ticketUrl: ''
+          ticketUrl: 'https://www.eventbrite.com/e/the-5-dollar-showdown-tickets-2005560106266'
         }
       ];
 
       const CLIPS = [
         {
-          id: 'clip-1',
-          youtubeId: '29JHePGAPLQ',
-          url: 'https://www.youtube.com/watch?v=29JHePGAPLQ',
-          tagEn: 'Stand-Up & Interview · Español',
-          tagEs: 'Stand-Up y Entrevista · Español',
-          titleEn: 'Michael López "El WiFi": Comedia, Vida y Conexiones',
-          titleEs: 'Michael López "El WiFi": Comedia, Vida y Conexiones',
-          descEn: 'How Michael got the "El Wi-Fi" nickname, his path from behind-the-camera work to live comedy stages, and turning everyday hustle into laughs.',
-          descEs: 'Cómo obtuvo el apodo de "El Wi-Fi", sus inicios detrás de cámaras hasta los escenarios en vivo y cómo convierte la vida diaria en comedia.',
-          poster: 'assets/michael-el-wifi-portrait.webp'
-        },
-        {
-          id: 'clip-2',
+          id: 'clip-film',
+          featured: true,
           youtubeId: '97pXT6TUXpo',
           url: 'https://www.youtube.com/watch?v=97pXT6TUXpo',
-          tagEn: 'Feature Film · Official Trailer',
+          tagEn: 'Independent Film · Official Trailer',
           tagEs: 'Película Independiente · Tráiler Oficial',
-          titleEn: 'Horchata with Oatmilk — Official Trailer',
-          titleEs: 'Horchata with Oatmilk — Tráiler Oficial',
-          descEn: 'Directed by Chris "Lv" Leyva — an unapologetically L.A. Latino indie dramedy blending neighborhood comedy, family chaos, and culture clash.',
-          descEs: 'Dirigida por Chris "Lv" Leyva — comedia independiente latina en Los Ángeles sobre familia, barrio y choque cultural.',
-          poster: 'assets/merch-heavyweight-tee.webp'
+          titleEn: 'Horchata with Oatmilk',
+          titleEs: 'Horchata with Oatmilk',
+          descEn: 'Directed by Chris "Lv" Leyva — an L.A. Latino indie dramedy about family, neighborhood hustle, and holding onto your roots.',
+          descEs: 'Dirigida por Chris "Lv" Leyva — comedia dramática latina de Los Ángeles sobre familia, barrio y raíces.',
+          poster: 'assets/horchata-screening.webp'
+        },
+        {
+          id: 'clip-interview',
+          featured: false,
+          youtubeId: '29JHePGAPLQ',
+          url: 'https://www.youtube.com/watch?v=29JHePGAPLQ',
+          tagEn: 'Spanish-Language Interview',
+          tagEs: 'Entrevista en Español',
+          titleEn: 'Comedia, Vida y Conexiones',
+          titleEs: 'Comedia, Vida y Conexiones',
+          descEn: 'Michael shares the story behind the "El Wi-Fi" name and his jump from behind-the-camera work onto live stand-up stages.',
+          descEs: 'Michael cuenta de dónde nació el apodo "El Wi-Fi" y su salto detrás de cámaras al escenario de stand-up.',
+          poster: 'assets/michael-el-wifi-portrait.webp'
         }
       ];
 
       const MERCH_ITEMS = [
         {
+          id: 'bread-tee',
+          categories: ['bread_cash', 'apparel'],
+          priceNum: 38,
+          price: '$38',
+          badgeEn: 'Bread & Cash Drop',
+          badgeEs: 'Cápsula Bread & Cash',
+          specEn: '6.5 oz Garment-Dyed Cotton',
+          specEs: 'Algodón Grueso 6.5 oz',
+          nameEn: 'Bread & Cash Heavyweight Tee',
+          nameEs: 'Playera Heavyweight Bread & Cash',
+          descEn: 'Vintage washed-black boxy tee screen-printed with Michael’s TMB ENT Bread & Cash mascot—complete with Wi-Fi pupils.',
+          descEs: 'Playera negra deslavada de corte amplio con el personaje Bread & Cash de TMB ENT impreso al frente.',
+          options: ['S', 'M', 'L', 'XL', '2XL'],
+          img: 'assets/merch-bread-cash-tee.webp'
+        },
+        {
+          id: 'bread-hoodie',
+          categories: ['bread_cash', 'apparel'],
+          priceNum: 62,
+          price: '$62',
+          badgeEn: 'Chenille Patch',
+          badgeEs: 'Parche Bordado',
+          specEn: '10 oz Heavyweight Fleece',
+          specEs: 'Felpa Gruesa 10 oz',
+          nameEn: 'Bread & Cash Patch Sand Hoodie',
+          nameEs: 'Sudadera Arena Bread & Cash',
+          descEn: 'Soft bone-sand heavyweight fleece pullover finished with a raised embroidered TMB ENT Bread & Cash left-chest patch.',
+          descEs: 'Sudadera gruesa tono arena con parche bordado de relieve Bread & Cash en el pecho.',
+          options: ['S', 'M', 'L', 'XL', '2XL'],
+          img: 'assets/merch-bread-cash-hoodie.webp'
+        },
+        {
           id: 'merch-hat',
-          category: 'headwear',
+          categories: ['headwear'],
+          priceNum: 32,
           price: '$32',
-          badgeEn: 'Signature',
-          badgeEs: 'Clásico',
-          nameEn: 'EL WI-FI Embroidered Trucker Hat',
-          nameEs: 'Gorra Trucker Bordada EL WI-FI',
-          descEn: 'Sage-green front crown, mustard-yellow mesh back, and original yellow-bordered EL WI-FI embroidered patch.',
-          descEs: 'Frente verde salvia, malla amarilla mostaza y parche bordado original EL WI-FI.',
+          badgeEn: 'Stage Signature',
+          badgeEs: 'Clásico del Show',
+          specEn: 'Structured 5-Panel Mesh',
+          specEs: 'Malla Estructurada',
+          nameEn: 'EL WI-FI Stage Trucker Hat',
+          nameEs: 'Gorra Trucker EL WI-FI',
+          descEn: 'Sage-green crown, gold mesh back, and custom yellow-bordered EL WI-FI embroidered front patch.',
+          descEs: 'Corona verde salvia, malla dorada y parche frontal bordado original EL WI-FI.',
           options: ['One Size — Snapback'],
           img: 'assets/merch-trucker-hat.webp'
         },
         {
           id: 'merch-tee',
-          category: 'apparel',
+          categories: ['apparel'],
+          priceNum: 36,
           price: '$36',
-          badgeEn: 'Best Seller',
-          badgeEs: 'Más Vendido',
-          nameEn: 'EL WI-FI Long Beach Heavyweight Tee',
-          nameEs: 'Playera Heavyweight EL WI-FI Long Beach',
-          descEn: 'Vintage washed-black heavyweight cotton tee with gold-and-cream screen-printed EL WI-FI Long Beach chest graphic.',
-          descEs: 'Algodón grueso negro deslavado con estampado frontal dorado y crema EL WI-FI Long Beach.',
+          badgeEn: 'Long Beach Classic',
+          badgeEs: 'Clásico Long Beach',
+          specEn: '6.5 oz Combed Cotton',
+          specEs: 'Algodón Peinado 6.5 oz',
+          nameEn: 'EL WI-FI Long Beach Portrait Tee',
+          nameEs: 'Playera Retrato EL WI-FI Long Beach',
+          descEn: 'Washed-black heavyweight tee featuring the illustrated El Wi-Fi trucker-and-mustache crest.',
+          descEs: 'Playera negra deslavada con ilustración frontal de El Wi-Fi Long Beach.',
           options: ['S', 'M', 'L', 'XL', '2XL'],
           img: 'assets/merch-heavyweight-tee.webp'
         },
         {
           id: 'merch-hoodie',
-          category: 'apparel',
+          categories: ['apparel'],
+          priceNum: 58,
           price: '$58',
-          badgeEn: 'New Drop',
-          badgeEs: 'Nuevo',
-          nameEn: 'EL WI-FI Patch Heavyweight Sand Hoodie',
-          nameEs: 'Sudadera Heavyweight Arena EL WI-FI',
-          descEn: 'Warm bone-sand heavyweight fleece pullover with woven dark-and-gold EL WI-FI embroidered left-chest patch.',
-          descEs: 'Sudadera gruesa color arena con parche tejido y bordado EL WI-FI en el pecho.',
+          badgeEn: 'Woven Emblem',
+          badgeEs: 'Parche Tejido',
+          specEn: '10 oz Brushed Fleece',
+          specEs: 'Felpa Suave 10 oz',
+          nameEn: 'EL WI-FI Signal Sand Hoodie',
+          nameEs: 'Sudadera Arena Señal EL WI-FI',
+          descEn: 'Warm sand fleece pullover stitched with the dark-and-gold EL WI-FI signal badge.',
+          descEs: 'Sudadera cálida color arena con parche tejido negro y dorado EL WI-FI.',
           options: ['S', 'M', 'L', 'XL', '2XL'],
           img: 'assets/merch-sand-hoodie.webp'
         },
         {
           id: 'merch-beanie',
-          category: 'headwear',
+          categories: ['headwear'],
+          priceNum: 28,
           price: '$28',
-          badgeEn: 'One Size',
+          badgeEn: 'Night Show Essential',
           badgeEs: 'Talla Única',
-          nameEn: 'EL WI-FI Cuffed Embroidered Beanie',
+          specEn: 'Ribbed Acrylic Knit',
+          specEs: 'Tejido Acanalado',
+          nameEn: 'EL WI-FI Cuffed Knit Beanie',
           nameEs: 'Gorro Tejido Bordado EL WI-FI',
-          descEn: 'Charcoal-black ribbed knit cuffed beanie with direct golden-yellow EL WI-FI signal embroidery.',
-          descEs: 'Gorro tejido negro carbón con bordado frontal dorado EL WI-FI.',
+          descEn: 'Charcoal-black ribbed knit cuffed beanie with direct golden EL WI-FI embroidery.',
+          descEs: 'Gorro negro carbón con bordado frontal dorado EL WI-FI.',
           options: ['One Size — Cuffed'],
           img: 'assets/merch-cuffed-beanie.webp'
         },
         {
           id: 'merch-mug',
-          category: 'accessories',
+          categories: ['accessories'],
+          priceNum: 20,
           price: '$20',
           badgeEn: 'Horchata Ready',
-          badgeEs: 'Para Café u Horchata',
-          nameEn: 'EL WI-FI Long Beach Speckled Mug',
-          nameEs: 'Taza Cerámica EL WI-FI Long Beach',
-          descEn: '15oz speckled cream stoneware camp mug with matte-black rim and vintage EL WI-FI Long Beach seal.',
-          descEs: 'Taza de cerámica moteada con borde negro mate y sello clásico EL WI-FI Long Beach.',
+          badgeEs: 'Café u Horchata',
+          specEn: '15 oz Speckled Stoneware',
+          specEs: 'Cerámica 15 oz',
+          nameEn: 'Long Beach Speckled Camp Mug',
+          nameEs: 'Taza Cerámica Long Beach',
+          descEn: 'Speckled cream ceramic camp mug with matte-black rim and vintage Long Beach crest.',
+          descEs: 'Taza de cerámica moteada con borde negro mate y sello Long Beach.',
           options: ['15 oz Ceramic'],
           img: 'assets/merch-camp-mug.webp'
         },
         {
           id: 'merch-stickers',
-          category: 'accessories',
+          categories: ['accessories', 'bread_cash'],
+          priceNum: 12,
           price: '$12',
           badgeEn: '3-Pack Bundle',
-          badgeEs: 'Paquete de 3',
-          nameEn: 'EL WI-FI Die-Cut Vinyl Sticker Pack',
-          nameEs: 'Pack de 3 Stickers de Vinil EL WI-FI',
-          descEn: 'Weatherproof die-cut vinyl 3-pack: El Wi-Fi portrait emblem, signal patch badge, and Long Beach Comedy stamp.',
-          descEs: '3 stickers de vinil resistentes al agua: retrato El Wi-Fi, parche de señal y sello Long Beach Comedy.',
+          badgeEs: 'Pack de 3',
+          specEn: 'Weatherproof Matte Vinyl',
+          specEs: 'Vinil Impermeable',
+          nameEn: 'EL WI-FI Die-Cut Sticker Pack',
+          nameEs: 'Pack de 3 Stickers EL WI-FI',
+          descEn: 'Three die-cut weatherproof vinyl stickers: portrait emblem, signal patch, and Long Beach stamp.',
+          descEs: 'Tres stickers resistentes al agua: retrato El Wi-Fi, parche de señal y sello Long Beach.',
           options: ['3-Sticker Pack'],
           img: 'assets/merch-sticker-pack.webp'
         }
@@ -1009,7 +1234,10 @@
       let shows = SAMPLE_SHOWS.map(s => ({ ...s }));
       let bookingLeads = [];
       let activeMerchCat = 'all';
+      let activeQuickViewId = null;
       let selectedMerchOpt = {
+        'bread-tee': 'L',
+        'bread-hoodie': 'L',
         'merch-hat': 'One Size — Snapback',
         'merch-tee': 'L',
         'merch-hoodie': 'L',
@@ -1017,6 +1245,7 @@
         'merch-mug': '15 oz Ceramic',
         'merch-stickers': '3-Sticker Pack'
       };
+      let cart = [];
       let toastTimer = null;
 
       function t(key) {
@@ -1054,14 +1283,14 @@
       function shareProfile() {
         const liveUrl = window.location.href.startsWith('http') ? window.location.href : 'https://phdinbz-bot.github.io/el-wifi-comedy/';
         const shareData = {
-          title: 'Michael Lopez "El Wi-Fi" — Stand-Up Comedian & Actor',
-          text: 'Check out Michael Lopez ("El Wi-Fi") — upcoming stand-up shows, clips, merch & bookings:',
+          title: 'Michael Lopez “El Wi-Fi” — Stand-Up, Film & Long Beach Goods',
+          text: 'Check out Michael Lopez (“El Wi-Fi”) — upcoming shows, clips, Bread & Cash merch & bookings:',
           url: liveUrl
         };
         if (navigator.share) {
           navigator.share(shareData).catch(() => {});
         } else {
-          copyText('Michael Lopez ("El Wi-Fi") — ' + liveUrl, t('toast_shared'));
+          copyText('Michael Lopez (“El Wi-Fi”) — ' + liveUrl, t('toast_shared'));
         }
       }
 
@@ -1072,7 +1301,7 @@
         return {
           month: new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'America/Los_Angeles' }).format(d).toUpperCase(),
           day: new Intl.DateTimeFormat(locale, { day: '2-digit', timeZone: 'America/Los_Angeles' }).format(d),
-          weekday: new Intl.DateTimeFormat(locale, { weekday: 'short', timeZone: 'America/Los_Angeles' }).format(d),
+          weekday: new Intl.DateTimeFormat(locale, { weekday: 'long', timeZone: 'America/Los_Angeles' }).format(d),
           time: new Intl.DateTimeFormat(locale, { hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' }).format(d)
         };
       }
@@ -1092,15 +1321,15 @@
         if (upcoming.length > 0 && stubLabel) {
           const next = upcoming[0];
           const nf = formatShowDate(next.isoDate);
-          stubLabel.textContent = `${nf.month} ${nf.day} · ${next.city}`;
+          stubLabel.textContent = `${nf.month} ${nf.day} · Los Angeles, CA`;
         } else if (stubLabel) {
           stubLabel.textContent = 'Long Beach, CA · Live Stand-Up';
         }
 
         if (upcoming.length === 0) {
           container.innerHTML = `
-            <div class="py-12 px-6 rounded-2xl bg-white border border-ink/10 text-center">
-              <p class="font-display font-bold text-xl text-ink mb-2">${t('shows_empty_title')}</p>
+            <div class="py-12 px-6 rounded-2xl bg-cream border border-ink/10 text-center">
+              <p class="font-display font-bold text-2xl text-ink mb-2">${t('shows_empty_title')}</p>
               <p class="text-sm text-muted max-w-md mx-auto">${t('shows_empty_sub')}</p>
             </div>
           `;
@@ -1116,23 +1345,23 @@
             ctaHtml = `<a href="#book" class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-ink/20 text-ink text-xs font-bold hover:border-ink btn-press">${t('status_tba')}</a>`;
           } else {
             const label = s.status === 'free' ? t('status_free') : t('status_on_sale');
-            ctaHtml = `<a href="${s.ticketUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-ink hover:bg-gold text-bone hover:text-stage text-xs sm:text-sm font-bold btn-press">${label}</a>`;
+            ctaHtml = `<a href="${s.ticketUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-wine hover:bg-ink text-cream text-xs sm:text-sm font-extrabold btn-press shadow-sm">${label} ↗</a>`;
           }
 
           return `
-            <div class="p-4 sm:p-5 rounded-2xl bg-white border border-ink/10 card-lift flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div class="flex items-center gap-4 sm:gap-5">
-                <div class="w-16 shrink-0 rounded-xl bg-stage text-bone py-2.5 text-center border border-ink/10">
-                  <span class="block text-[10px] font-bold tracking-wider text-gold">${f.month}</span>
-                  <span class="block font-display font-extrabold text-2xl leading-none mt-0.5">${f.day}</span>
+            <article class="p-4 sm:p-6 rounded-2xl bg-cream border border-ink/15 card-lift flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center gap-4 sm:gap-6">
+                <div class="w-20 shrink-0 rounded-xl bg-wine text-cream py-3 text-center">
+                  <span class="block text-[11px] font-extrabold tracking-widest text-gold">${f.month}</span>
+                  <span class="block font-display font-extrabold text-3xl leading-none mt-1">${f.day}</span>
                 </div>
                 <div>
-                  <p class="font-display font-bold text-base sm:text-xl text-ink leading-snug">${s.venue}</p>
-                  <p class="text-xs sm:text-sm text-muted font-medium mt-0.5">${s.city} · ${f.weekday} ${f.time} PT</p>
+                  <h3 class="font-display font-bold text-xl sm:text-2xl text-ink leading-snug">${s.venue}</h3>
+                  <p class="text-xs sm:text-sm text-muted font-medium mt-1">${f.weekday}, ${f.time} PT · ${s.city}</p>
                 </div>
               </div>
               <div class="sm:shrink-0">${ctaHtml}</div>
-            </div>
+            </article>
           `;
         }).join('');
       }
@@ -1140,37 +1369,62 @@
       function renderClips() {
         const container = document.getElementById('clipsContainer');
         if (!container) return;
-        container.innerHTML = CLIPS.map(c => {
-          const tag = lang === 'es' ? c.tagEs : c.tagEn;
-          const title = lang === 'es' ? c.titleEs : c.titleEn;
-          const desc = lang === 'es' ? c.descEs : c.descEn;
-          return `
-            <article class="bg-stageCard rounded-2xl border border-white/10 overflow-hidden card-lift flex flex-col">
-              <button type="button" data-clip-id="${c.id}" class="clip-trigger relative aspect-video w-full bg-black overflow-hidden photo-zoom text-left group">
-                <img src="${c.poster}" alt="${title}" class="w-full h-full object-cover object-top opacity-80" />
-                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex items-center justify-center">
-                  <span class="w-16 h-16 rounded-full bg-gold text-stage flex items-center justify-center shadow-2xl group-hover:scale-105 transition-transform">
-                    <svg class="w-7 h-7 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-                  </span>
-                </div>
-                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-black/75 border border-white/15 text-gold text-[11px] font-bold">${tag}</span>
-              </button>
-              <div class="p-6 flex-1 flex flex-col justify-between gap-5">
-                <div>
-                  <h3 class="font-display font-bold text-xl text-bone leading-snug mb-2">${title}</h3>
-                  <p class="text-sm text-bone/70 leading-relaxed">${desc}</p>
-                </div>
-                <div class="flex items-center justify-between pt-4 border-t border-white/10">
-                  <button type="button" data-clip-id="${c.id}" class="clip-trigger text-sm font-bold text-gold hover:text-bone inline-flex items-center gap-1.5 transition-colors">
-                    <span>${t('clip_watch_btn')}</span>
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                  </button>
-                  <a href="${c.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-bone/60 hover:text-bone">YouTube ↗</a>
-                </div>
+        const film = CLIPS[0];
+        const interview = CLIPS[1];
+
+        const fTag = lang === 'es' ? film.tagEs : film.tagEn;
+        const fTitle = lang === 'es' ? film.titleEs : film.titleEn;
+        const fDesc = lang === 'es' ? film.descEs : film.descEn;
+
+        const iTag = lang === 'es' ? interview.tagEs : interview.tagEn;
+        const iTitle = lang === 'es' ? interview.titleEs : interview.titleEn;
+        const iDesc = lang === 'es' ? interview.descEs : interview.descEn;
+
+        container.innerHTML = `
+          <article class="lg:col-span-7 bg-stageCard rounded-2xl border border-white/10 overflow-hidden card-lift grid grid-cols-1 sm:grid-cols-12">
+            <button type="button" data-clip-id="${film.id}" class="clip-trigger sm:col-span-6 relative aspect-[4/5] sm:aspect-auto min-h-[280px] bg-black overflow-hidden photo-zoom text-left group">
+              <img src="${film.poster}" alt="Michael Lopez onstage at Horchata with Oatmilk screening" class="w-full h-full object-cover object-top" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end p-4">
+                <span class="w-12 h-12 rounded-full bg-gold text-stage flex items-center justify-center shadow-xl group-hover:scale-105 transition-transform">
+                  <svg class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </span>
               </div>
-            </article>
-          `;
-        }).join('');
+            </button>
+            <div class="sm:col-span-6 p-6 sm:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-gold mb-2">${fTag}</span>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-cream leading-tight mb-3">${fTitle}</h3>
+                <p class="text-sm text-bone/75 leading-relaxed">${fDesc}</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-white/10">
+                <button type="button" data-clip-id="${film.id}" class="clip-trigger px-4 py-2.5 rounded-xl bg-gold text-stage text-xs font-extrabold btn-press">${t('clip_watch_btn')}</button>
+                <a href="${film.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-bone/70 hover:text-cream">YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="lg:col-span-5 bg-stageCard rounded-2xl border border-white/10 overflow-hidden card-lift flex flex-col">
+            <button type="button" data-clip-id="${interview.id}" class="clip-trigger relative aspect-video w-full bg-black overflow-hidden photo-zoom text-left group">
+              <img src="${interview.poster}" alt="${iTitle}" class="w-full h-full object-cover object-top opacity-85" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent flex items-center justify-center">
+                <span class="w-14 h-14 rounded-full bg-gold text-stage flex items-center justify-center shadow-xl group-hover:scale-105 transition-transform">
+                  <svg class="w-6 h-6 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </span>
+              </div>
+            </button>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-gold mb-2">${iTag}</span>
+                <h3 class="font-display font-bold text-2xl text-cream leading-snug mb-2">${iTitle}</h3>
+                <p class="text-sm text-bone/75 leading-relaxed">${iDesc}</p>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                <button type="button" data-clip-id="${interview.id}" class="clip-trigger text-xs font-extrabold text-gold hover:text-cream">${t('clip_watch_btn')} →</button>
+                <a href="${interview.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-bone/70 hover:text-cream">YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+        `;
 
         container.querySelectorAll('.clip-trigger').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -1180,47 +1434,148 @@
         });
       }
 
+      function addToBag(itemId) {
+        const item = MERCH_ITEMS.find(x => x.id === itemId);
+        if (!item) return;
+        const opt = selectedMerchOpt[item.id] || item.options[0];
+        const key = `${item.id}::${opt}`;
+        const existing = cart.find(c => c.key === key);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.push({ key, itemId: item.id, opt, qty: 1 });
+        }
+        renderCart();
+        showToast(t('toast_added_bag'));
+      }
+
+      function renderCart() {
+        const totalQty = cart.reduce((acc, c) => acc + c.qty, 0);
+        const subtotal = cart.reduce((acc, c) => {
+          const item = MERCH_ITEMS.find(x => x.id === c.itemId);
+          return acc + (item ? item.priceNum * c.qty : 0);
+        }, 0);
+
+        document.getElementById('cartBadge').textContent = String(totalQty);
+        document.getElementById('merchSectionBagCount').textContent = String(totalQty);
+        document.getElementById('cartSubtotal').textContent = `$${subtotal}`;
+
+        const threshold = 75;
+        const pct = Math.min(100, Math.round((subtotal / threshold) * 100));
+        document.getElementById('cartShippingBar').style.width = `${pct}%`;
+        document.getElementById('cartShippingText').textContent = subtotal >= threshold
+          ? t('bag_ship_unlocked')
+          : t('bag_ship_away').replace('${amt}', '$' + (threshold - subtotal));
+
+        const listEl = document.getElementById('cartItemsList');
+        if (!listEl) return;
+
+        if (cart.length === 0) {
+          listEl.innerHTML = `<p class="text-sm text-muted py-8 text-center">${t('bag_empty')}</p>`;
+          return;
+        }
+
+        listEl.innerHTML = cart.map(c => {
+          const item = MERCH_ITEMS.find(x => x.id === c.itemId);
+          if (!item) return '';
+          const name = lang === 'es' ? item.nameEs : item.nameEn;
+          return `
+            <div class="flex items-center gap-3.5 p-3 rounded-xl bg-white border border-ink/10">
+              <img src="${item.img}" alt="${name}" class="w-16 h-16 rounded-lg object-cover shrink-0 bg-sand" />
+              <div class="flex-1 min-w-0">
+                <p class="font-bold text-sm text-ink truncate">${name}</p>
+                <p class="text-xs text-muted">${c.opt} · ${item.price}</p>
+                <div class="flex items-center gap-2 mt-2">
+                  <button type="button" data-cart-dec="${c.key}" class="w-6 h-6 rounded bg-bone border border-ink/15 text-xs font-bold">−</button>
+                  <span class="text-xs font-bold w-5 text-center">${c.qty}</span>
+                  <button type="button" data-cart-inc="${c.key}" class="w-6 h-6 rounded bg-bone border border-ink/15 text-xs font-bold">+</button>
+                </div>
+              </div>
+              <span class="font-display font-bold text-sm text-ink">$${item.priceNum * c.qty}</span>
+            </div>
+          `;
+        }).join('');
+
+        listEl.querySelectorAll('[data-cart-inc]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const entry = cart.find(x => x.key === btn.dataset.cartInc);
+            if (entry) entry.qty += 1;
+            renderCart();
+          });
+        });
+        listEl.querySelectorAll('[data-cart-dec]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = cart.findIndex(x => x.key === btn.dataset.cartDec);
+            if (idx > -1) {
+              cart[idx].qty -= 1;
+              if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            }
+            renderCart();
+          });
+        });
+      }
+
+      function openQuickView(item) {
+        activeQuickViewId = item.id;
+        const name = lang === 'es' ? item.nameEs : item.nameEn;
+        const desc = lang === 'es' ? item.descEs : item.descEn;
+        const spec = lang === 'es' ? item.specEs : item.specEn;
+        const opt = selectedMerchOpt[item.id] || item.options[0];
+        document.getElementById('merchModalTitle').textContent = name;
+        document.getElementById('merchModalImg').src = item.img;
+        document.getElementById('merchModalImg').alt = name;
+        document.getElementById('merchModalSummary').textContent = `${item.price} · ${opt}`;
+        document.getElementById('merchModalSpec').textContent = spec;
+        document.getElementById('merchModalDesc').textContent = desc;
+        document.getElementById('merchModal').classList.remove('hidden');
+      }
+
       function renderMerch() {
         const container = document.getElementById('merchContainer');
         if (!container) return;
         document.querySelectorAll('.merch-cat-btn').forEach(btn => {
           const active = btn.dataset.merchCat === activeMerchCat;
           btn.className = 'merch-cat-btn px-4 py-2 rounded-full text-xs font-bold border btn-press ' +
-            (active ? 'bg-ink text-bone border-ink' : 'bg-white text-ink border-ink/15 hover:border-ink');
+            (active ? 'bg-ink text-cream border-ink' : 'bg-cream text-ink border-ink/15 hover:border-ink');
         });
         const visibleItems = activeMerchCat === 'all'
           ? MERCH_ITEMS
-          : MERCH_ITEMS.filter(x => x.category === activeMerchCat);
+          : MERCH_ITEMS.filter(x => x.categories.includes(activeMerchCat));
 
         container.innerHTML = visibleItems.map(item => {
           const name = lang === 'es' ? item.nameEs : item.nameEn;
           const desc = lang === 'es' ? item.descEs : item.descEn;
           const badge = lang === 'es' ? item.badgeEs : item.badgeEn;
+          const spec = lang === 'es' ? item.specEs : item.specEn;
           const currentOpt = selectedMerchOpt[item.id] || item.options[0];
           const optsHtml = item.options.map(opt => {
             const active = opt === currentOpt;
-            return `<button type="button" data-merch-id="${item.id}" data-opt="${opt}" class="merch-opt-btn px-3 py-1.5 rounded-lg text-xs font-bold border transition-colors ${active ? 'bg-ink text-bone border-ink' : 'bg-bone text-ink border-ink/15 hover:border-ink'}">${opt}</button>`;
+            return `<button type="button" data-merch-id="${item.id}" data-opt="${opt}" class="merch-opt-btn px-2.5 py-1 rounded-md text-[11px] font-bold border transition-colors ${active ? 'bg-ink text-cream border-ink' : 'bg-bone text-ink border-ink/15 hover:border-ink'}">${opt}</button>`;
           }).join('');
 
           return `
-            <article class="bg-white rounded-2xl border border-ink/10 overflow-hidden card-lift flex flex-col">
-              <div class="relative aspect-[4/3] w-full bg-sand overflow-hidden photo-zoom">
+            <article class="bg-cream rounded-2xl border border-ink/15 overflow-hidden card-lift flex flex-col">
+              <button type="button" data-qv-id="${item.id}" class="merch-qv-btn relative aspect-[4/3] w-full bg-sand overflow-hidden photo-zoom text-left">
                 <img src="${item.img}" alt="${name}" class="w-full h-full object-cover" />
                 <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stage/90 text-gold text-[10px] font-bold uppercase tracking-wider">${badge}</span>
-              </div>
-              <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4">
+              </button>
+              <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-4">
                 <div>
-                  <div class="flex items-start justify-between gap-3 mb-2">
-                    <h3 class="font-display font-bold text-lg text-ink leading-snug">${name}</h3>
+                  <div class="flex items-start justify-between gap-2 mb-1">
+                    <h3 class="font-display font-bold text-base sm:text-lg text-ink leading-snug">${name}</h3>
                     <span class="font-display font-extrabold text-lg text-ink shrink-0">${item.price}</span>
                   </div>
-                  <p class="text-sm text-muted leading-relaxed mb-4">${desc}</p>
+                  <p class="text-[11px] font-bold text-sageDark mb-2">${spec}</p>
+                  <p class="text-xs text-muted leading-relaxed mb-3">${desc}</p>
                   <div>
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-muted mb-2">${t('merch_size_label')}</span>
-                    <div class="flex flex-wrap gap-1.5">${optsHtml}</div>
+                    <span class="block text-[10px] font-bold uppercase tracking-wider text-muted mb-1.5">${t('merch_size_label')}</span>
+                    <div class="flex flex-wrap gap-1">${optsHtml}</div>
                   </div>
                 </div>
-                <button type="button" data-buy-id="${item.id}" class="merch-buy-btn w-full py-3.5 px-4 rounded-xl bg-ink hover:bg-gold text-bone hover:text-stage font-bold text-sm btn-press">${t('merch_buy_btn')}</button>
+                <div class="flex gap-2">
+                  <button type="button" data-buy-id="${item.id}" class="merch-buy-btn flex-1 py-3 px-3 rounded-xl bg-ink hover:bg-gold text-cream hover:text-stage font-extrabold text-xs btn-press">${t('merch_add_bag')}</button>
+                  <button type="button" data-qv-id="${item.id}" class="merch-qv-btn px-3 py-3 rounded-xl border border-ink/15 hover:border-ink text-ink font-bold text-xs btn-press">${t('merch_quick_view')}</button>
+                </div>
               </div>
             </article>
           `;
@@ -1234,14 +1589,13 @@
         });
 
         container.querySelectorAll('.merch-buy-btn').forEach(btn => {
+          btn.addEventListener('click', () => addToBag(btn.dataset.buyId));
+        });
+
+        container.querySelectorAll('.merch-qv-btn').forEach(btn => {
           btn.addEventListener('click', () => {
-            const item = MERCH_ITEMS.find(x => x.id === btn.dataset.buyId);
-            if (!item) return;
-            const name = lang === 'es' ? item.nameEs : item.nameEn;
-            const opt = selectedMerchOpt[item.id] || item.options[0];
-            document.getElementById('merchModalTitle').textContent = name;
-            document.getElementById('merchModalSummary').textContent = `${item.price} · ${opt}`;
-            document.getElementById('merchModal').classList.remove('hidden');
+            const item = MERCH_ITEMS.find(x => x.id === btn.dataset.qvId);
+            if (item) openQuickView(item);
           });
         });
       }
@@ -1316,6 +1670,7 @@
         renderShows();
         renderClips();
         renderMerch();
+        renderCart();
         renderAgentPanel();
       }
 
@@ -1336,7 +1691,7 @@
       document.getElementById('langEnBtn').addEventListener('click', () => { lang = 'en'; applyLanguage(); });
       document.getElementById('langEsBtn').addEventListener('click', () => { lang = 'es'; applyLanguage(); });
 
-      // Desktop vs Mobile frame preview switcher
+      // Viewport preview switcher
       const vDesk = document.getElementById('viewDesktopBtn');
       const vMob = document.getElementById('viewMobileBtn');
       if (vDesk && vMob) {
@@ -1360,6 +1715,32 @@
       document.getElementById('headerShareBtn').addEventListener('click', shareProfile);
       document.getElementById('sectionShareBtn').addEventListener('click', shareProfile);
 
+      // Hero Capsule Quick Add Hat
+      document.getElementById('quickAddHeroHatBtn').addEventListener('click', () => {
+        addToBag('merch-hat');
+        document.getElementById('cartModal').classList.remove('hidden');
+      });
+
+      // Bag Drawer Open / Close
+      const openBag = () => {
+        document.getElementById('cartCheckoutNotice').classList.add('hidden');
+        document.getElementById('cartModal').classList.remove('hidden');
+      };
+      const closeBag = () => document.getElementById('cartModal').classList.add('hidden');
+      document.getElementById('headerCartBtn').addEventListener('click', openBag);
+      document.getElementById('merchOpenBagBtn').addEventListener('click', openBag);
+      document.getElementById('closeCartModal').addEventListener('click', closeBag);
+      document.getElementById('cartModal').addEventListener('click', e => {
+        if (e.target.id === 'cartModal') closeBag();
+      });
+      document.getElementById('cartCheckoutBtn').addEventListener('click', () => {
+        if (cart.length === 0) {
+          showToast(t('bag_empty'));
+          return;
+        }
+        document.getElementById('cartCheckoutNotice').classList.remove('hidden');
+      });
+
       // Mobile menu
       const mobileBtn = document.getElementById('mobileMenuBtn');
       const mobileMenu = document.getElementById('mobileMenu');
@@ -1379,19 +1760,26 @@
         });
       });
 
-      // Modals
+      // Video Modal
       document.getElementById('closeVideoModal').addEventListener('click', closeVideoModal);
       document.getElementById('videoModal').addEventListener('click', e => {
         if (e.target.id === 'videoModal') closeVideoModal();
       });
 
+      // Merch Quick View Modal
       const closeMerch = () => document.getElementById('merchModal').classList.add('hidden');
       document.getElementById('closeMerchModal').addEventListener('click', closeMerch);
       document.getElementById('merchModalDoneBtn').addEventListener('click', closeMerch);
+      document.getElementById('merchModalAddBagBtn').addEventListener('click', () => {
+        if (activeQuickViewId) addToBag(activeQuickViewId);
+        closeMerch();
+        openBag();
+      });
       document.getElementById('merchModal').addEventListener('click', e => {
         if (e.target.id === 'merchModal') closeMerch();
       });
 
+      // Agent Mode Modal
       const openAgent = () => { renderAgentPanel(); document.getElementById('agentModal').classList.remove('hidden'); };
       const closeAgent = () => document.getElementById('agentModal').classList.add('hidden');
       document.getElementById('openAgentFromShows').addEventListener('click', openAgent);
@@ -1406,7 +1794,7 @@
         copyText('booking@elwificomedy.example', t('toast_copied'));
       });
 
-      // Merch filters
+      // Merch category filter
       document.querySelectorAll('.merch-cat-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           activeMerchCat = btn.dataset.merchCat;
@@ -1414,7 +1802,7 @@
         });
       });
 
-      // Booking form
+      // Booking Form
       document.getElementById('bookingForm').addEventListener('submit', e => {
         e.preventDefault();
         const errEl = document.getElementById('formError');
